@@ -208,44 +208,104 @@
 
                 <div class="col-lg-6">
                     <div class="contact-card">
-                        <form>
-                            <div class="form-group-spacing">
-                                <input type="text" class="form-control custom-input" placeholder="Name" required>
-                            </div>
+                    
+                            <form method="POST" action="contact-submit.php" id="contact-form">
 
-                            <div class="row">
-                                <div class="col-md-6 form-group-spacing">
-                                    <input type="tel" class="form-control custom-input" placeholder="Phone" required>
+                                <div class="form-group-spacing">
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        class="form-control custom-input"
+                                        placeholder="Name"
+                                        maxlength="100"
+                                        required
+                                    >
                                 </div>
-                                <div class="col-md-6 form-group-spacing">
-                                    <input type="email" class="form-control custom-input" placeholder="Email" required>
+
+                                <div class="row">
+                                    <div class="col-md-6 form-group-spacing">
+                                        <input
+                                            type="tel"
+                                            name="phone"
+                                            class="form-control custom-input"
+                                            placeholder="Phone"
+                                            maxlength="25"
+                                            required
+                                        >
+                                    </div>
+
+                                    <div class="col-md-6 form-group-spacing">
+                                        <input
+                                            type="email"
+                                            name="email"
+                                            class="form-control custom-input"
+                                            placeholder="Email"
+                                            maxlength="254"
+                                            required
+                                        >
+                                    </div>
                                 </div>
-                            </div>
 
-                            <div class="row">
-                                <div class="col-md-6 form-group-spacing">
-                                    <input type="text" class="form-control custom-input" placeholder="Company Name">
+                                <div class="row">
+                                    <div class="col-md-6 form-group-spacing">
+                                        <input
+                                            type="text"
+                                            name="company"
+                                            class="form-control custom-input"
+                                            placeholder="Company Name"
+                                            maxlength="150"
+                                        >
+                                    </div>
+
+                                    <div class="col-md-6 form-group-spacing">
+                                        <input
+                                            type="text"
+                                            name="referral"
+                                            class="form-control custom-input"
+                                            placeholder="How did you hear about us?"
+                                            maxlength="150"
+                                        >
+                                    </div>
                                 </div>
-                                <div class="col-md-6 form-group-spacing">
-                                    <input type="text" class="form-control custom-input" placeholder="How did you hear about us?">
+
+                                <div class="form-group-spacing">
+                                    <textarea
+                                        name="message"
+                                        class="form-control custom-input"
+                                        rows="3"
+                                        placeholder="Message"
+                                        maxlength="10000"
+                                        required
+                                    ></textarea>
                                 </div>
-                            </div>
 
-                            <div class="form-group-spacing">
-                                <textarea class="form-control custom-input" rows="1" placeholder="Message" required></textarea>
-                            </div>
+                                <div class="form-check mb-4 mt-4">
+                                    <input
+                                        class="form-check-input"
+                                        type="checkbox"
+                                        name="privacy"
+                                        value="Yes"
+                                        id="privacyCheck"
+                                        required
+                                    >
 
-                            <div class="form-check mb-4 mt-4">
-                                <input class="form-check-input" type="checkbox" id="privacyCheck" required>
-                                <label class="form-check-label" for="privacyCheck">
-                                    I agree that my personal information will be processed and stored by risetech
-                                </label>
-                            </div>
+                                    <label class="form-check-label" for="privacyCheck">
+                                        I agree that my personal information will be processed
+                                        and stored by DVI INTERNATIONAL.
+                                    </label>
+                                </div>
 
-                            <button type="submit" class="btn btn-custom mt-2">
-                                Send Message
-                            </button>
-                        </form>
+                                <!-- Honeypot spam protection -->
+                                <div style="position:absolute;left:-9999px;" aria-hidden="true">
+                                    <input type="text" name="website" tabindex="-1" autocomplete="off">
+                                </div>
+
+                                <button type="submit" name="submit" value="1" class="btn btn-custom mt-2">
+                                    Send Message
+                                </button>
+
+                            </form>
+
                     </div>
                 </div>
 
