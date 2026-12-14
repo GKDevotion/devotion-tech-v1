@@ -283,7 +283,7 @@
     .referral-card a {
         color: #fff;
         font-weight: 600;
-        font-size: 0.8rem;
+        font-size: 1rem;
     }
 
     /* RELATED ROLES */
