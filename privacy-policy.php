@@ -190,7 +190,7 @@
     }
 
     .data-table thead {
-        background: #1a1d29;
+        background: var(--light-blue);
         color: #fff;
     }
 
@@ -239,7 +239,7 @@
 
     /* CONTACT BOX */
     .contact-box {
-        background: #0d1330;
+        background: var(--light-blue);
         color: #fff;
         border-radius: 14px;
         padding: 32px 34px;

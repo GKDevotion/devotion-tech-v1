@@ -199,7 +199,7 @@
   }
 
   .cookie-table thead {
-    background: var(--ink);
+    background: var(--light-blue);
     color: #fff;
   }
 
@@ -295,7 +295,7 @@
 
   /* CONTACT BOX */
   .contact-box {
-    background: var(--navy);
+    background: var(--light-blue);
     color: #fff;
     border-radius: 14px;
     padding: 32px 34px;

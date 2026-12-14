@@ -211,7 +211,7 @@
   }
 
   table.info-table thead tr {
-    background: #12172e;
+    background: var(--light-blue);
     color: #fff;
   }
 
@@ -260,7 +260,7 @@
   }
 
   .contact-cta {
-    background: #12172e;
+    background: var(--light-blue);
     border-radius: 14px;
     padding: 34px 40px;
     color: #fff;

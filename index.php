@@ -159,8 +159,8 @@
               </div>
             </div>
             <div class="clutch-bottom">
-              <span class="clutch-logo">Devotion</span>
-              <span class="clutch-reviews">2000 Reviews</span>
+              <span class="clutch-logo">Devotion Technology</span>
+              <!-- <span class="clutch-reviews">2000 Reviews</span> -->
             </div>
           </div>
           <div class="divider d-none d-md-block ms-4"></div>
