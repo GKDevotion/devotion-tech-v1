@@ -1,4 +1,116 @@
 <?php
+    session_start();
+    if (empty($_SESSION['career_form_token'])) {
+        $_SESSION['career_form_token'] = bin2hex(random_bytes(32));
+    }
+    $careerFormToken = $_SESSION['career_form_token'];
+    $careerFormErrors = [];
+    $careerFormValues = [];
+    $careerFormNotice = isset($_SESSION['career_form_notice']) ? $_SESSION['career_form_notice'] : null;
+    unset($_SESSION['career_form_notice']);
+
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        foreach (['full_name', 'email', 'phone', 'position', 'experience', 'linkedin', 'description'] as $field) {
+            $careerFormValues[$field] = isset($_POST[$field]) && is_string($_POST[$field]) ? trim($_POST[$field]) : '';
+        }
+        $submittedToken = isset($_POST['career_form_token']) && is_string($_POST['career_form_token']) ? $_POST['career_form_token'] : '';
+        if (!hash_equals($careerFormToken, $submittedToken)) {
+            $careerFormErrors[] = 'Your form session expired. Please review the form and submit it again.';
+        }
+
+        $fullName = $careerFormValues['full_name'];
+        $email = $careerFormValues['email'];
+        $phone = $careerFormValues['phone'];
+        $positionOptions = ['', 'Senior Network Engineer', 'Full-Stack Developer (React / Node)', 'IT Support Specialist (L2)', 'Cloud Solutions Architect', 'Business Development Executive', 'Cybersecurity Analyst'];
+        $experienceOptions = ['', 'Less than 1 year', '1-3 years', '3-5 years', '5-10 years', '10+ years'];
+
+        if ($fullName === '' || strlen($fullName) > 120) {
+            $careerFormErrors[] = 'Enter your name (up to 120 characters).';
+        }
+        if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254) {
+            $careerFormErrors[] = 'Enter a valid email address.';
+        }
+        if (!preg_match('/^[0-9+().\-\s]{7,25}$/', $phone)) {
+            $careerFormErrors[] = 'Enter a valid phone number.';
+        }
+        if (!in_array($careerFormValues['position'], $positionOptions, true)) {
+            $careerFormErrors[] = 'Choose a valid position of interest.';
+        }
+        if (!in_array($careerFormValues['experience'], $experienceOptions, true)) {
+            $careerFormErrors[] = 'Choose a valid experience range.';
+        }
+        if ($careerFormValues['linkedin'] !== '' && !filter_var($careerFormValues['linkedin'], FILTER_VALIDATE_URL)) {
+            $careerFormErrors[] = 'Enter a valid LinkedIn or portfolio URL, including https://.';
+        }
+        if (strlen($careerFormValues['description']) > 3000) {
+            $careerFormErrors[] = 'Keep your short note under 3,000 characters.';
+        }
+        if (empty($_POST['consent'])) {
+            $careerFormErrors[] = 'Please agree to the recruitment privacy notice before submitting.';
+        }
+
+        $resume = isset($_FILES['resume']) ? $_FILES['resume'] : null;
+        $resumeExtension = $resume && isset($resume['name']) ? strtolower(pathinfo($resume['name'], PATHINFO_EXTENSION)) : '';
+        $resumeTypes = [
+            'pdf' => ['application/pdf'],
+            'doc' => ['application/msword', 'application/x-ole-storage', 'application/CDFV2', 'application/octet-stream'],
+            'docx' => ['application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'application/zip', 'application/x-zip', 'application/octet-stream']
+        ];
+        if (!$resume || !isset($resume['error']) || $resume['error'] !== UPLOAD_ERR_OK) {
+            $careerFormErrors[] = 'Attach your resume in PDF, DOC, or DOCX format (up to 5MB).';
+        } elseif (!in_array($resumeExtension, ['pdf', 'doc', 'docx'], true) || (int) $resume['size'] > 5 * 1024 * 1024 || !is_uploaded_file($resume['tmp_name'])) {
+            $careerFormErrors[] = 'Your resume must be a PDF, DOC, or DOCX file no larger than 5MB.';
+        } else {
+            if (!class_exists('finfo')) {
+                $careerFormErrors[] = 'Resume file validation is unavailable right now. Please email your resume to hello@devotiontech.io.';
+            } else {
+                $fileInfo = new finfo(FILEINFO_MIME_TYPE);
+                $resumeMime = $fileInfo->file($resume['tmp_name']);
+            }
+            if (!$careerFormErrors && !in_array($resumeMime, $resumeTypes[$resumeExtension], true)) {
+                $careerFormErrors[] = 'The uploaded file content does not match its file type. Please choose a valid PDF, DOC, or DOCX resume.';
+            }
+        }
+
+        if (!$careerFormErrors) {
+            $safeName = preg_replace('/[^A-Za-z0-9._-]/', '_', basename($resume['name']));
+            $safeName = trim(substr($safeName, 0, 120), '._-');
+            if ($safeName === '') {
+                $safeName = 'resume.' . $resumeExtension;
+            }
+            $boundary = '=_CareerApplication_' . bin2hex(random_bytes(18));
+            $position = $careerFormValues['position'] !== '' ? $careerFormValues['position'] : 'General Application';
+            $experience = $careerFormValues['experience'] !== '' ? $careerFormValues['experience'] : 'Not specified';
+            $note = $careerFormValues['description'] !== '' ? $careerFormValues['description'] : 'No additional note provided.';
+            $message = "A new careers application has been submitted.\r\n\r\n" .
+                "Name: {$fullName}\r\nEmail: {$email}\r\nPhone: {$phone}\r\n" .
+                "Position: {$position}\r\nExperience: {$experience}\r\n" .
+                "LinkedIn / Portfolio: " . ($careerFormValues['linkedin'] !== '' ? $careerFormValues['linkedin'] : 'Not provided') . "\r\n\r\n" .
+                "Applicant note:\r\n{$note}\r\n";
+            $attachment = chunk_split(base64_encode(file_get_contents($resume['tmp_name'])));
+            $mailBody = "--{$boundary}\r\n" .
+                "Content-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\n\r\n{$message}\r\n" .
+                "--{$boundary}\r\n" .
+                "Content-Type: {$resumeMime}; name=\"{$safeName}\"\r\n" .
+                "Content-Transfer-Encoding: base64\r\n" .
+                "Content-Disposition: attachment; filename=\"{$safeName}\"\r\n\r\n{$attachment}\r\n" .
+                "--{$boundary}--\r\n";
+            $mailHeaders = [
+                'From: Devotion Technologies <hello@devotiontech.io>',
+                'Reply-To: ' . $email,
+                'MIME-Version: 1.0',
+                'Content-Type: multipart/mixed; boundary="' . $boundary . '"'
+            ];
+
+            if (function_exists('mail') && @mail('hello@devotiontech.io', 'Career application received', $mailBody, implode("\r\n", $mailHeaders))) {
+                $_SESSION['career_form_notice'] = ['type' => 'success', 'text' => 'Thank you. Your application has been submitted successfully.'];
+                header('Location: careear.php#submit-resume', true, 303);
+                exit;
+            }
+            $careerFormErrors[] = 'We could not send your application right now. Please try again shortly or email your resume to hello@devotiontech.io.';
+        }
+    }
+
     $seo = [
         'title' => 'Devotion Technologies Careers | Build Your Future With Us',
         'description' => 'Discover exciting career opportunities at Devotion Technologies. Work with talented professionals and contribute to innovative software, web, and digital technology solutions.',
@@ -894,6 +1006,7 @@
   .form-field input[type="text"],
   .form-field input[type="email"],
   .form-field input[type="tel"],
+  .form-field input[type="url"],
   .form-field select,
   .form-field textarea{
     border:1px solid #e7e3da;
@@ -1006,33 +1119,40 @@
 
     <div class="apply-form-card">
       <h3>Submit Your Resume</h3>
-      <form>
+      <?php if ($careerFormNotice): ?>
+        <p role="status" style="color:#247a43; margin:0 0 16px;"><?= htmlspecialchars($careerFormNotice['text'], ENT_QUOTES, 'UTF-8') ?></p>
+      <?php endif; ?>
+      <?php if ($careerFormErrors): ?>
+        <div role="alert" style="color:#a12626; margin:0 0 16px;"><ul style="margin:0; padding-left:20px;"><?php foreach ($careerFormErrors as $error): ?><li><?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?></li><?php endforeach; ?></ul></div>
+      <?php endif; ?>
+      <form method="post" action="careear.php#submit-resume" enctype="multipart/form-data">
+        <input type="hidden" name="career_form_token" value="<?= htmlspecialchars($careerFormToken, ENT_QUOTES, 'UTF-8') ?>">
         <div class="form-row">
           <div class="form-field">
             <label for="full_name">Full Name <span class="req">*</span></label>
-            <input type="text" id="full_name" placeholder="Your full name" required>
+            <input type="text" id="full_name" name="full_name" placeholder="Your full name" maxlength="120" value="<?= htmlspecialchars($careerFormValues['full_name'] ?? '', ENT_QUOTES, 'UTF-8') ?>" required>
           </div>
           <div class="form-field">
             <label for="email">Email Address <span class="req">*</span></label>
-            <input type="email" id="email" placeholder="you@example.com" required>
+            <input type="email" id="email" name="email" placeholder="you@example.com" maxlength="254" value="<?= htmlspecialchars($careerFormValues['email'] ?? '', ENT_QUOTES, 'UTF-8') ?>" required>
           </div>
         </div>
 
         <div class="form-row">
           <div class="form-field">
             <label for="phone">Phone Number <span class="req">*</span></label>
-            <input type="tel" id="phone" placeholder="Enter Your Number" required>
+            <input type="tel" id="phone" name="phone" placeholder="Enter Your Number" maxlength="25" value="<?= htmlspecialchars($careerFormValues['phone'] ?? '', ENT_QUOTES, 'UTF-8') ?>" required>
           </div>
           <div class="form-field">
             <label for="position">Position of Interest</label>
-            <select>
+            <select id="position" name="position">
               <option value="">General Application</option>
-              <option value="">Senior Network Engineer</option>
-              <option value="">Full-Stack Developer (React / Node)</option>
-              <option value="">IT Support Specialist (L2)</option>
-              <option value="">Cloud Solutions Architect</option>
-              <option value="">Business Development Executive</option>
-              <option value="">Cybersecurity Analyst</option>
+              <option value="Senior Network Engineer" <?= ($careerFormValues['position'] ?? '') === 'Senior Network Engineer' ? 'selected' : '' ?>>Senior Network Engineer</option>
+              <option value="Full-Stack Developer (React / Node)" <?= ($careerFormValues['position'] ?? '') === 'Full-Stack Developer (React / Node)' ? 'selected' : '' ?>>Full-Stack Developer (React / Node)</option>
+              <option value="IT Support Specialist (L2)" <?= ($careerFormValues['position'] ?? '') === 'IT Support Specialist (L2)' ? 'selected' : '' ?>>IT Support Specialist (L2)</option>
+              <option value="Cloud Solutions Architect" <?= ($careerFormValues['position'] ?? '') === 'Cloud Solutions Architect' ? 'selected' : '' ?>>Cloud Solutions Architect</option>
+              <option value="Business Development Executive" <?= ($careerFormValues['position'] ?? '') === 'Business Development Executive' ? 'selected' : '' ?>>Business Development Executive</option>
+              <option value="Cybersecurity Analyst" <?= ($careerFormValues['position'] ?? '') === 'Cybersecurity Analyst' ? 'selected' : '' ?>>Cybersecurity Analyst</option>
             </select>
           </div>
         </div>
@@ -1040,18 +1160,18 @@
         <div class="form-row">
           <div class="form-field">
             <label for="experience">Years of Experience</label>
-            <select>
+            <select id="experience" name="experience">
               <option value="">Select an option</option>
-              <option value="">Less than 1 year</option>
-              <option value="">1–3 years</option>
-              <option value="">3–5 years</option>
-              <option value="">5–10 years</option>
-              <option value="">10+ years</option>
+              <option value="Less than 1 year" <?= ($careerFormValues['experience'] ?? '') === 'Less than 1 year' ? 'selected' : '' ?>>Less than 1 year</option>
+              <option value="1-3 years" <?= ($careerFormValues['experience'] ?? '') === '1-3 years' ? 'selected' : '' ?>>1–3 years</option>
+              <option value="3-5 years" <?= ($careerFormValues['experience'] ?? '') === '3-5 years' ? 'selected' : '' ?>>3–5 years</option>
+              <option value="5-10 years" <?= ($careerFormValues['experience'] ?? '') === '5-10 years' ? 'selected' : '' ?>>5–10 years</option>
+              <option value="10+ years" <?= ($careerFormValues['experience'] ?? '') === '10+ years' ? 'selected' : '' ?>>10+ years</option>
             </select>
           </div>
           <div class="form-field">
             <label for="linkedin">LinkedIn / Portfolio URL</label>
-            <input type="text" id="linkedin" placeholder="https://">
+            <input type="url" id="linkedin" name="linkedin" placeholder="https://" value="<?= htmlspecialchars($careerFormValues['linkedin'] ?? '', ENT_QUOTES, 'UTF-8') ?>">
           </div>
         </div>
 
@@ -1062,7 +1182,7 @@
               <div class="upload-icon">⬆</div>
               <div class="upload-title">Click to upload or drag and drop</div>
               <div class="upload-sub">PDF, DOC, or DOCX — up to 5MB</div>
-              <input type="file" id="resume-upload" accept=".pdf,.doc,.docx">
+              <input type="file" id="resume-upload" name="resume" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
             </label>
           </div>
         </div>
@@ -1070,12 +1190,12 @@
         <div class="form-row">
           <div class="form-field full">
             <label for="description">A Short Note (optional)</label>
-            <textarea id="description" placeholder="Tell us a little about yourself and why you'd like to join Devotion Technology."></textarea>
+            <textarea id="description" name="description" maxlength="3000" placeholder="Tell us a little about yourself and why you'd like to join Devotion Technology."><?= htmlspecialchars($careerFormValues['description'] ?? '', ENT_QUOTES, 'UTF-8') ?></textarea>
           </div>
         </div>
 
         <div class="consent-row">
-          <input type="checkbox" id="consent" required>
+          <input type="checkbox" id="consent" name="consent" value="yes" <?= !empty($_POST['consent']) ? 'checked' : '' ?> required>
           <label for="consent">I agree to let Devotion Technology store and process my information for recruitment purposes, in line with the Privacy Policy.</label>
         </div>
 

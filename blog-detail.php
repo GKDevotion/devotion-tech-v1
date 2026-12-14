@@ -1,11 +1,26 @@
 <?php
+    require_once(__DIR__ . '/includes/blog-data.php');
+    $slug = isset($_GET['slug']) ? preg_replace('/[^a-z0-9-]/', '', strtolower($_GET['slug'])) : '';
+    $post = $slug === '' && !empty($blogPosts) ? $blogPosts[0] : blog_find_post($blogPosts, $slug);
+    if (!$post) { http_response_code(404); }
+    $postTitle = $post ? $post['title'] : 'Article not found';
     $seo = [
-        'title' => 'Latest Technology Insights & Blogs | Devotion Technologies',
-        'description' => 'Explore Devotion Technologies blogs covering the latest trends in software development, web technologies, digital solutions, IT innovations, and business technology insights.',
-        'keywords' => 'Devotion Technologies blog, technology blog, software development trends, web development insights, IT solutions, digital technology news',
-        'author' => 'Devotion Technologies'
+        'title' => $postTitle . ' | Devotion Technologies Blog',
+        'description' => $post ? $post['excerpt'] : 'The requested article could not be found.',
+        'keywords' => $post ? implode(', ', $post['tags']) : 'Devotion Technologies blog',
+        'author' => $post ? $post['author'] : 'Devotion Technologies'
     ];
     include_once('elements/header.php');
+    if (!$post) {
+        echo '<main class="container" style="padding:80px 0"><h1>Article not found</h1><p>This article may have moved or the link may be incorrect.</p><a href="blog.php">Browse all blogs</a></main>';
+        include_once('elements/footer.php');
+        return;
+    }
+    $postIndex = 0;
+    foreach ($blogPosts as $index => $item) { if ($item['slug'] === $post['slug']) { $postIndex = $index; break; } }
+    $previousPost = $blogPosts[($postIndex + count($blogPosts) - 1) % count($blogPosts)];
+    $nextPost = $blogPosts[($postIndex + 1) % count($blogPosts)];
+    $relatedPosts = array_values(array_filter($blogPosts, function ($item) use ($post) { return $item['slug'] !== $post['slug']; }));
 ?>
 
 <style>
@@ -714,249 +729,44 @@
 <!-- TITLE BAND -->
 <section class="title-band">
     <div class="container">
-        <div class="breadcrumb">
-            <a href="#">Home</a><span class="sep">/</span><a href="#">Blog</a><span class="sep">/</span>
-            <span class="current">Why 24/7 Monitoring Is No Longer Optional</span>
-        </div>
-        <span class="post-cat">Cybersecurity</span>
-        <h1>Why 24/7 Monitoring Is No Longer Optional for Mid-Sized Businesses</h1>
+        <div class="breadcrumb"><a href="index.php">Home</a><span class="sep">/</span><a href="blog.php">Blog</a><span class="sep">/</span><span class="current"><?= blog_h($post['category']) ?></span></div>
+        <span class="post-cat"><?= blog_h($post['category']) ?></span>
+        <h1><?= blog_h($post['title']) ?></h1>
         <div class="post-meta-row">
-            <div class="author">
-                <div class="avatar">RK</div>
-                <div>
-                    <div class="author-name">Ravi Kapoor</div>
-                    <div class="author-role">Head of Security</div>
-                </div>
-            </div>
-            <span class="meta-sep">·</span>
-            <span class="meta-item">July 2, 2026</span>
-            <span class="meta-sep">·</span>
-            <span class="meta-item">7 min read</span>
-            <span class="meta-sep">·</span>
-            <span class="meta-item">1.2K views</span>
+            <div class="author"><div class="avatar"><?= blog_h($post['initials']) ?></div><div><div class="author-name"><?= blog_h($post['author']) ?></div><div class="author-role"><?= blog_h($post['role']) ?></div></div></div>
+            <span class="meta-sep">·</span><span class="meta-item"><?= blog_h(date('F j, Y', strtotime($post['date']))) ?></span>
+            <span class="meta-sep">·</span><span class="meta-item"><?= blog_h($post['read_time']) ?></span>
         </div>
     </div>
 </section>
-
 <div class="container">
-    <!-- FEATURED IMAGE -->
-    <div class="featured-image">
-        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1400&q=80" alt="Server monitoring room">
-    </div>
-    <p class="image-caption">Round-the-clock monitoring has become the baseline, not the upgrade.</p>
-
+    <div class="featured-image"><img src="<?= blog_h($post['image']) ?>" alt="<?= blog_h($post['alt']) ?>"></div>
+    <p class="image-caption"><?= blog_h($post['excerpt']) ?></p>
     <div class="layout">
-        <!-- ARTICLE BODY -->
         <article class="article-body">
-
-            <p>Three years ago, 24/7 monitoring was something only enterprise IT budgets could justify. Today, it's the difference between catching a breach in minutes and discovering it in a customer's inbox — because attackers have shifted their focus toward exactly the businesses that assume they're too small to be a target.</p>
-
-            <p>We work with dozens of mid-sized companies, and the pattern is consistent: the businesses that get hit hardest aren't the ones with weak defenses — they're the ones whose defenses go unwatched outside office hours.</p>
-
-            <h2 id="why-it-matters">Why the threat landscape changed</h2>
-            <p>Automated attack tooling doesn't take weekends off, and neither do the attackers running it. Credential-stuffing bots, scanning worms, and ransomware droppers operate on a 24-hour clock, probing for the exact window when a company's internal team has gone home.</p>
-
-            <blockquote>
-                "The average time to detect a breach without continuous monitoring is measured in days. With it, we're talking minutes."
-                <span>— Internal incident response data, Devotion Technology</span>
-            </blockquote>
-
-            <h2 id="what-changes">What continuous monitoring actually changes</h2>
-            <p>It's not just about having someone awake at 3 a.m. Proper 24/7 monitoring combines automated alerting, a trained team to triage those alerts, and a documented response plan so action happens without waiting for approval chains.</p>
-
-            <ul>
-                <li><strong>Faster containment</strong> — isolating an affected system within minutes rather than hours limits how far an intrusion can spread.</li>
-                <li><strong>Fewer false alarms</strong> — mature monitoring tunes out noise so real incidents don't get lost in a flood of low-priority alerts.</li>
-                <li><strong>Compliance coverage</strong> — many frameworks now expect documented, continuous oversight, not periodic checks.</li>
-            </ul>
-
-            <div class="inline-image">
-                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1000&q=80" alt="Network operations center">
-            </div>
-
-            <h3>The cost of the alternative</h3>
-            <p>Downtime from an undetected incident tends to cost far more than the monitoring service that would have caught it early. Beyond the direct recovery cost, there's the harder-to-price damage: lost customer trust, delayed projects, and the internal hours spent reconstructing what happened after the fact.</p>
-
-            <div class="highlight-box">
-                <h4>Quick takeaway</h4>
-                <p>If your current setup only reviews logs during business hours, you have a blind spot for roughly two-thirds of every day. Closing that gap is usually one of the highest-return changes a growing business can make to its security posture.</p>
-            </div>
-
-            <h2 id="getting-started">Getting started without overhauling everything</h2>
-            <p>You don't need to rebuild your whole stack to add continuous monitoring. Most teams start by connecting existing logging and alerting tools to a managed monitoring service, then layering in a response plan for the alerts that matter most.</p>
-            <ol>
-                <li>Audit what's currently logged and where those logs live.</li>
-                <li>Identify the handful of alert types that represent real risk.</li>
-                <li>Put a 24/7 escalation path in place for those alerts specifically.</li>
-                <li>Expand coverage gradually as the process proves itself.</li>
-            </ol>
-
-            <p>Security doesn't have to be all-or-nothing. Starting with the highest-risk gaps and building outward gets you most of the benefit without the disruption of a full overhaul on day one.</p>
-
-            <!-- TAGS + SHARE -->
+            <?= $post['body'] ?>
             <div class="tags-share">
-                <div class="post-tags">
-                    <span class="tag">Cybersecurity</span>
-                    <span class="tag">Monitoring</span>
-                    <span class="tag">Risk Management</span>
-                </div>
-                <div class="share-row">
-                    <span>Share:</span>
-                    <div class="share-icon">in</div>
-                    <div class="share-icon">X</div>
-                    <div class="share-icon">f</div>
-                    <div class="share-icon">✉</div>
-                </div>
+                <div class="post-tags"><?php foreach ($post['tags'] as $tag): ?><span class="tag"><?= blog_h($tag) ?></span><?php endforeach; ?></div>
+                <div class="share-row"><span>Share:</span><a class="share-icon" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=<?= rawurlencode('http://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']) ?>" aria-label="Share on LinkedIn">in</a><a class="share-icon" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=<?= rawurlencode('http://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']) ?>" aria-label="Share on Facebook">f</a></div>
             </div>
-
-            <!-- AUTHOR BOX -->
-            <div class="author-box">
-                <div class="avatar">RK</div>
-                <div>
-                    <h4>Ravi Kapoor</h4>
-                    <div class="role">Head of Security, Devotion Technology</div>
-                    <p>Ravi leads the security practice at Devotion Technology, working with growing businesses to build monitoring and incident response programs that scale with them.</p>
-                </div>
-            </div>
-
-            <!-- PREV / NEXT -->
+            <div class="author-box"><div class="avatar"><?= blog_h($post['initials']) ?></div><div><h4><?= blog_h($post['author']) ?></h4><div class="role"><?= blog_h($post['role']) ?>, Devotion Technologies</div><p>Our team shares practical guidance from the work of designing, building, and supporting digital products and technology systems.</p></div></div>
             <div class="post-nav">
-                <a href="#" class="prev">
-                    <div class="direction">← Previous Article</div>
-                    <div class="title">A Founder's Guide to Ransomware Readiness</div>
-                </a>
-                <a href="#" class="next">
-                    <div class="direction">Next Article →</div>
-                    <div class="title">Migrating Legacy Systems to the Cloud Without Downtime</div>
-                </a>
+                <a href="<?= blog_h(blog_url($previousPost)) ?>" class="prev"><div class="direction">← Previous Article</div><div class="title"><?= blog_h($previousPost['title']) ?></div></a>
+                <a href="<?= blog_h(blog_url($nextPost)) ?>" class="next"><div class="direction">Next Article →</div><div class="title"><?= blog_h($nextPost['title']) ?></div></a>
             </div>
-
-            <!-- COMMENTS -->
-            <div class="comments-section">
-                <h3>Comments (3)</h3>
-
-                <div class="comment">
-                    <div class="avatar">MJ</div>
-                    <div class="comment-body">
-                        <div class="comment-head"><strong>Maya Joshi</strong><span>Jul 3, 2026</span></div>
-                        <p>Great breakdown. We rolled out something similar last quarter and the drop in false-positive alerts alone made it worth it.</p>
-                        <a href="#" class="comment-reply">Reply</a>
-                    </div>
-                </div>
-
-                <div class="comment">
-                    <div class="avatar">DT</div>
-                    <div class="comment-body">
-                        <div class="comment-head"><strong>Daniel Torres</strong><span>Jul 3, 2026</span></div>
-                        <p>Curious how you'd recommend prioritizing which alert types to escalate first for a 15-person team with no dedicated security hire yet.</p>
-                        <a href="#" class="comment-reply">Reply</a>
-                    </div>
-                </div>
-
-                <div class="comment">
-                    <div class="avatar">PS</div>
-                    <div class="comment-body">
-                        <div class="comment-head"><strong>Priya Shah</strong><span>Jul 4, 2026</span></div>
-                        <p>The point about compliance coverage is underrated — this came up directly in our last audit.</p>
-                        <a href="#" class="comment-reply">Reply</a>
-                    </div>
-                </div>
-
-                <div class="comment-form">
-                    <h4>Leave a comment</h4>
-                    <div class="form-row">
-                        <input type="text" placeholder="Your name">
-                        <input type="email" placeholder="Your email">
-                    </div>
-                    <textarea placeholder="Write your comment..."></textarea>
-                    <button>Post Comment</button>
-                </div>
-            </div>
-
         </article>
-
-        <!-- SIDEBAR -->
-        <div>
-            <div class="sidebar-block">
-                <h4>On This Page</h4>
-                <ul class="toc-list">
-                    <li><a href="#why-it-matters"><span class="num">01</span> Why the threat landscape changed</a></li>
-                    <li><a href="#what-changes"><span class="num">02</span> What continuous monitoring changes</a></li>
-                    <li><a href="#getting-started"><span class="num">03</span> Getting started without an overhaul</a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-block">
-                <h4>Categories</h4>
-                <ul class="cat-list">
-                    <li><a href="#">Cloud Solutions <span>18</span></a></li>
-                    <li><a href="#">Cybersecurity <span>24</span></a></li>
-                    <li><a href="#">IT Strategy <span>15</span></a></li>
-                    <li><a href="#">Case Studies <span>9</span></a></li>
-                    <li><a href="#">Backup & Recovery <span>11</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-block">
-                <h4>Popular This Month</h4>
-                <div class="popular-post">
-                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=140&q=80" alt="Popular post">
-                    <div>
-                        <h5>Outsourced vs In-House IT: What Actually Costs Less</h5>
-                        <span>Jun 22, 2026</span>
-                    </div>
-                </div>
-                <div class="popular-post">
-                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=140&q=80" alt="Popular post">
-                    <div>
-                        <h5>Disaster Recovery Plans Most Teams Get Wrong</h5>
-                        <span>May 30, 2026</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="cta-block">
-                <h4>Need IT support?</h4>
-                <p>Talk to our team about a free infrastructure assessment.</p>
-                <button>Book A Free Call</button>
-            </div>
-        </div>
+        <aside>
+            <div class="sidebar-block"><h4>On This Page</h4><ul class="toc-list"><?php foreach ($post['toc'] as $index => $item): ?><li><a href="#<?= blog_h($item['id']) ?>"><span class="num"><?= sprintf('%02d', $index + 1) ?></span><?= blog_h($item['title']) ?></a></li><?php endforeach; ?></ul></div>
+            <div class="sidebar-block"><h4>More Articles</h4><?php foreach (array_slice($relatedPosts, 0, 3) as $item): ?><a class="popular-post" href="<?= blog_h(blog_url($item)) ?>"><img src="<?= blog_h($item['image']) ?>" alt="" loading="lazy"><div><h5><?= blog_h($item['title']) ?></h5><span><?= blog_h(date('M j, Y', strtotime($item['date']))) ?></span></div></a><?php endforeach; ?></div>
+            <div class="cta-block"><h4>Need IT support?</h4><p>Talk to our team about a free infrastructure assessment.</p><a href="contact.php" class="load-more">Book A Free Call</a></div>
+        </aside>
     </div>
 </div>
-
-<!-- RELATED POSTS -->
-<section class="related">
-    <div class="container">
-        <div class="section-label"><span>Related Articles</span></div>
-        <div class="related-grid">
-            <div class="rcard">
-                <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=500&q=80" alt="Related post">
-                <div class="rcard-body">
-                    <div class="rcard-cat">Cybersecurity</div>
-                    <h5>A Founder's Guide to Ransomware Readiness</h5>
-                    <span class="meta-item">Jun 7, 2026 · 4 min read</span>
-                </div>
-            </div>
-            <div class="rcard">
-                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&q=80" alt="Related post">
-                <div class="rcard-body">
-                    <div class="rcard-cat">Cloud Solutions</div>
-                    <h5>Migrating Legacy Systems to the Cloud Without Downtime</h5>
-                    <span class="meta-item">Jun 28, 2026 · 5 min read</span>
-                </div>
-            </div>
-            <div class="rcard">
-                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=500&q=80" alt="Related post">
-                <div class="rcard-body">
-                    <div class="rcard-cat">IT Strategy</div>
-                    <h5>Network Segmentation for Growing Teams</h5>
-                    <span class="meta-item">May 12, 2026 · 6 min read</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
+<section class="related"><div class="container"><div class="section-label"><span>Related Articles</span></div><div class="related-grid">
+    <?php foreach (array_slice($relatedPosts, 0, 3) as $item): ?>
+        <a class="rcard" href="<?= blog_h(blog_url($item)) ?>"><img src="<?= blog_h($item['image']) ?>" alt="<?= blog_h($item['alt']) ?>" loading="lazy"><div class="rcard-body"><div class="rcard-cat"><?= blog_h($item['category']) ?></div><h5><?= blog_h($item['title']) ?></h5><span class="meta-item"><?= blog_h(date('M j, Y', strtotime($item['date']))) ?> · <?= blog_h($item['read_time']) ?></span></div></a>
+    <?php endforeach; ?>
+</div></div></section>
 <?php
 include_once('elements/faqs.php');
 include_once('elements/footer.php');

@@ -5,6 +5,14 @@
         'keywords' => 'Devotion Technologies blog, technology insights, software development blog, web development trends, IT solutions blog, digital transformation',
         'author' => 'Devotion Technologies'
     ];
+    require_once(__DIR__ . '/includes/blog-data.php');
+    $selectedCategory = isset($_GET['category']) ? trim($_GET['category']) : '';
+    $visibleBlogPosts = $selectedCategory === '' ? $blogPosts : array_values(array_filter($blogPosts, function ($post) use ($selectedCategory) { return strcasecmp($post['category'], $selectedCategory) === 0; }));
+    $postsPerPage = 6;
+    $totalPages = max(1, (int) ceil(count($visibleBlogPosts) / $postsPerPage));
+    $currentPage = isset($_GET['page']) ? max(1, (int) $_GET['page']) : 1;
+    $currentPage = min($currentPage, $totalPages);
+    $pagePosts = array_slice($visibleBlogPosts, ($currentPage - 1) * $postsPerPage, $postsPerPage);
     include_once('elements/header.php');
 ?>
 <style>
@@ -137,6 +145,33 @@
 
     .load-more:hover {
         background: #ab8139;
+        color: #fff;
+    }
+
+    .blog-pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 28px;
+    }
+
+    .blog-pagination a,
+    .blog-pagination span {
+        min-width: 42px;
+        padding: 10px 14px;
+        border: 1px solid #e8e8ee;
+        border-radius: 8px;
+        color: #1a1d29;
+        text-align: center;
+        font-weight: 700;
+    }
+
+    .blog-pagination a:hover,
+    .blog-pagination .current-page {
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -307,147 +342,82 @@
 
         <!-- MAIN ARTICLE LIST -->
         <div>
-            <div class="section-label"><span>Latest Articles</span></div>
-
-            <div class="article-row">
-                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&q=80" alt="Server room">
-                <div>
-                    <div class="article-cat">Cybersecurity</div>
-                    <h3><a href="blog-detail.php">Why 24/7 Monitoring Is No Longer Optional for Mid-Sized Businesses</a></h3>
-                    <p>A rise in targeted attacks on small and mid-sized companies means always-on monitoring has shifted from a nice-to-have to the baseline.</p>
-                    <div class="article-meta">
-                        <div class="avatar-sm">RK</div>
-                        <span>Ravi Kapoor</span><span class="dot"></span>
-                        <span>Jul 2, 2026</span><span class="dot"></span>
-                        <span>7 min read</span>
+            <div class="section-label" id="latest-articles"><span><?= $selectedCategory !== "" ? blog_h($selectedCategory) : "Latest Articles" ?></span></div>
+            <?php foreach ($pagePosts as $post): ?>
+                <article class="article-row">
+                    <a href="<?= blog_h(blog_url($post)) ?>" aria-label="Read <?= blog_h($post['title']) ?>">
+                        <img src="<?= blog_h($post['image']) ?>" alt="<?= blog_h($post['alt']) ?>" loading="lazy">
+                    </a>
+                    <div>
+                        <div class="article-cat"><?= blog_h($post['category']) ?></div>
+                        <h3><a href="<?= blog_h(blog_url($post)) ?>"><?= blog_h($post['title']) ?></a></h3>
+                        <p><?= blog_h($post['excerpt']) ?></p>
+                        <div class="article-meta">
+                            <div class="avatar-sm"><?= blog_h($post['initials']) ?></div>
+                            <span><?= blog_h($post['author']) ?></span><span class="dot"></span>
+                            <span><?= blog_h(date('M j, Y', strtotime($post['date']))) ?></span><span class="dot"></span>
+                            <span><?= blog_h($post['read_time']) ?></span>
+                        </div>
                     </div>
-                </div>
-            </div>
-
-            <div class="article-row">
-                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&q=80" alt="Cloud infrastructure">
-                <div>
-                    <div class="article-cat">Cloud Solutions</div>
-                    <h3><a href="blog-detail.php">Migrating Legacy Systems to the Cloud Without Downtime</a></h3>
-                    <p>A step-by-step framework for planning a migration your customers never notice.</p>
-                    <div class="article-meta">
-                        <div class="avatar-sm">SP</div>
-                        <span>Sana Patel</span><span class="dot"></span>
-                        <span>Jun 28, 2026</span><span class="dot"></span>
-                        <span>5 min read</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="article-row">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500&q=80" alt="Team meeting">
-                <div>
-                    <div class="article-cat">IT Strategy</div>
-                    <h3><a href="blog-detail.php">Building an IT Roadmap That Survives Contact With Reality</a></h3>
-                    <p>Why most 12-month IT plans fail by month three — and how to design one that doesn't.</p>
-                    <div class="article-meta">
-                        <div class="avatar-sm">AM</div>
-                        <span>Arjun Mehta</span><span class="dot"></span>
-                        <span>Jun 21, 2026</span><span class="dot"></span>
-                        <span>6 min read</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="article-row">
-                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&q=80" alt="Data dashboard">
-                <div>
-                    <div class="article-cat">Case Study</div>
-                    <h3><a href="blog-detail.php">How RemoteCo Scaled Their Platform to 500K Users</a></h3>
-                    <p>An inside look at the backend rebuild that cut load times by 60%.</p>
-                    <div class="article-meta">
-                        <div class="avatar-sm">NV</div>
-                        <span>Neha Verma</span><span class="dot"></span>
-                        <span>Jun 14, 2026</span><span class="dot"></span>
-                        <span>8 min read</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="article-row">
-                <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=500&q=80" alt="Lock and security">
-                <div>
-                    <div class="article-cat">Cybersecurity</div>
-                    <h3><a href="blog-detail.php">A Founder's Guide to Ransomware Readiness</a></h3>
-                    <p>The five controls that stop most attacks before they start.</p>
-                    <div class="article-meta">
-                        <div class="avatar-sm">RK</div>
-                        <span>Ravi Kapoor</span><span class="dot"></span>
-                        <span>Jun 7, 2026</span><span class="dot"></span>
-                        <span>4 min read</span>
-                    </div>
-                </div>
-            </div>
-
-            <a href="#" class="load-more">Load More Articles</a>
+                </article>
+            <?php endforeach; ?>
+            <?php if (!$visibleBlogPosts): ?><p>No articles are currently available in this category.</p><?php endif; ?>
+            <?php if ($totalPages > 1): ?>
+                <nav class="blog-pagination" aria-label="Blog pages">
+                    <?php if ($currentPage > 1): ?>
+                        <a href="?<?= http_build_query(array_filter(['category' => $selectedCategory, 'page' => $currentPage - 1], function ($value) { return $value !== ''; })) ?>" aria-label="Previous page">&laquo;</a>
+                    <?php endif; ?>
+                    <?php for ($pageNumber = 1; $pageNumber <= $totalPages; $pageNumber++): ?>
+                        <?php if ($pageNumber === $currentPage): ?>
+                            <span class="current-page" aria-current="page"><?= $pageNumber ?></span>
+                        <?php else: ?>
+                            <a href="?<?= http_build_query(array_filter(['category' => $selectedCategory, 'page' => $pageNumber], function ($value) { return $value !== ''; })) ?>" aria-label="Page <?= $pageNumber ?>"><?= $pageNumber ?></a>
+                        <?php endif; ?>
+                    <?php endfor; ?>
+                    <?php if ($currentPage < $totalPages): ?>
+                        <a href="?<?= http_build_query(array_filter(['category' => $selectedCategory, 'page' => $currentPage + 1], function ($value) { return $value !== ''; })) ?>" aria-label="Next page">&raquo;</a>
+                    <?php endif; ?>
+                </nav>
+            <?php endif; ?>
         </div>
-
         <!-- SIDEBAR -->
         <div>
-
             <div class="sidebar-block">
                 <h4>Categories</h4>
                 <ul class="cat-list">
-                    <li><a href="javascript:void();">Cloud Solutions <span>18</span></a></li>
-                    <li><a href="javascript:void();">Cybersecurity <span>24</span></a></li>
-                    <li><a href="javascript:void();">IT Strategy <span>15</span></a></li>
-                    <li><a href="javascript:void();">Case Studies <span>9</span></a></li>
-                    <li><a href="javascript:void();">Backup & Recovery <span>11</span></a></li>
+                    <?php
+                    $categoryCounts = [];
+                    foreach ($blogPosts as $post) {
+                        $categoryCounts[$post['category']] = isset($categoryCounts[$post['category']]) ? $categoryCounts[$post['category']] + 1 : 1;
+                    }
+                    foreach ($categoryCounts as $category => $count): ?>
+                        <li><a href="?category=<?= rawurlencode($category) ?>#latest-articles"><?= blog_h($category) ?><span><?= (int) $count ?></span></a></li>
+                    <?php endforeach; ?>
                 </ul>
             </div>
-
             <div class="sidebar-block">
                 <h4>Popular This Month</h4>
-                <div class="popular-post">
-                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=140&q=80" alt="Popular post">
-                    <div>
-                        <h5>Outsourced vs In-House IT: What Actually Costs Less</h5>
-                        <span>Jun 22, 2026</span>
-                    </div>
-                </div>
-                <div class="popular-post">
-                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=140&q=80" alt="Popular post">
-                    <div>
-                        <h5>Disaster Recovery Plans Most Teams Get Wrong</h5>
-                        <span>May 30, 2026</span>
-                    </div>
-                </div>
-                <div class="popular-post">
-                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=140&q=80" alt="Popular post">
-                    <div>
-                        <h5>Network Segmentation for Growing Teams</h5>
-                        <span>May 12, 2026</span>
-                    </div>
-                </div>
+                <?php foreach (array_slice($blogPosts, 0, 3) as $post): ?>
+                    <a class="popular-post" href="<?= blog_h(blog_url($post)) ?>">
+                        <img src="<?= blog_h($post['image']) ?>" alt="" loading="lazy">
+                        <div><h5><?= blog_h($post['title']) ?></h5><span><?= blog_h(date('M j, Y', strtotime($post['date']))) ?></span></div>
+                    </a>
+                <?php endforeach; ?>
             </div>
-
             <div class="sidebar-block">
                 <h4>Popular Tags</h4>
                 <div class="tag-cloud">
-                    <span class="tag">Cloud</span>
-                    <span class="tag">Security</span>
-                    <span class="tag">DevOps</span>
-                    <span class="tag">Backup</span>
-                    <span class="tag">Strategy</span>
-                    <span class="tag">Networking</span>
-                    <span class="tag">Automation</span>
+                    <?php $allTags = []; foreach ($blogPosts as $post) { $allTags = array_merge($allTags, $post['tags']); } foreach (array_slice(array_unique($allTags), 0, 8) as $tag): ?>
+                        <span class="tag"><?= blog_h($tag) ?></span>
+                    <?php endforeach; ?>
                 </div>
             </div>
-
             <div class="cta-block">
                 <h4>Need IT support?</h4>
                 <p>Talk to our team about a free infrastructure assessment.</p>
-                <button>Book A Free Call</button>
+                <a href="contact.php" class="load-more">Book A Free Call</a>
             </div>
-            
-        </div>
-
-    </div>
+        </div>    </div>
 </div>
 
 <?php
