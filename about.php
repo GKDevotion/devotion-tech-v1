@@ -69,14 +69,14 @@
           display: flex;
           align-items: center;
           justify-content: center;
-          color: #aa8038;
+          color: #ab8139;
           font-size: 1.5rem;
           font-weight: bold;
           z-index: 3;
         }
 
         /* Colors & Typography */
-        .text-custom { color: #aa8038; }
+        .text-custom { color: #ab8139; }
         .accent-dot {
             height: 10px; width: 10px; border-radius: 50%; display: inline-block;
         }
@@ -120,7 +120,7 @@
                     <div class="feature-item">
                         <div class="mb-3">
                             <span class="accent-dot bg-primary"></span>
-                            <span class="accent-dot" style="background-color: #aa8038;"></span>
+                            <span class="accent-dot" style="background-color: #ab8139;"></span>
                             <small class="fw-bold ms-2 fs-5">01</small>
                         </div>
                         <h4>Strategy</h4>
@@ -130,7 +130,7 @@
                     <div class="feature-item">
                         <div class="mb-3">
                           <span class="accent-dot bg-primary"></span>
-                          <span class="accent-dot" style="background-color: #aa8038;"></span>
+                          <span class="accent-dot" style="background-color: #ab8139;"></span>
                           <small class="fw-bold ms-2 fs-5">02</small>
                         </div>
                         <h4>Planning</h4>
@@ -140,7 +140,7 @@
                     <div class="feature-item">
                         <div class="mb-3">
                           <span class="accent-dot bg-primary"></span>
-                          <span class="accent-dot" style="background-color: #aa8038;"></span>
+                          <span class="accent-dot" style="background-color: #ab8139;"></span>
                           <small class="fw-bold ms-2 fs-5">03</small>
                         </div>
                         <h4>Security</h4>
@@ -150,7 +150,7 @@
                     <div class="feature-item">
                         <div class="mb-3">
                           <span class="accent-dot bg-primary"></span>
-                          <span class="accent-dot" style="background-color: #aa8038;"></span>
+                          <span class="accent-dot" style="background-color: #ab8139;"></span>
                           <small class="fw-bold ms-2 fs-5">04</small>
                         </div>
                         <h4>Support</h4>
@@ -193,12 +193,12 @@
 
         .feature-icon { 
           font-size: 1.8rem; 
-          color: #aa8038; 
+          color: #ab8139; 
           margin-bottom: 10px; 
         }
 
         .btn-custom {
-            background-color: #aa8038; /* Matches your light blue reference */
+            background-color: #ab8139; /* Matches your light blue reference */
             border: none;
             padding: 10px 25px;
             border-radius: 5px;
@@ -206,7 +206,7 @@
             font-weight: 600;
         }
         .btn-custom:hover { 
-          background-color: #aa8038; 
+          background-color: #ab8139; 
           color: #fff;
         }
 
@@ -286,7 +286,7 @@
         }
         .check-list li::before { 
           content: "✓"; 
-          color: #aa8038; 
+          color: #ab8139; 
           font-weight: bold; 
           margin-right: 10px; 
         }
@@ -296,7 +296,7 @@
             width: 120px;
             height: 120px;
             border-radius: 50%;
-            background-color: #aa8038; /* Custom color applied */
+            background-color: #ab8139; /* Custom color applied */
             display: flex;
             align-items: center;
             justify-content: center;
@@ -352,7 +352,7 @@
       }
 
       .badge-custom {
-          background-color: #aa8038; /* Keeping original blue per image */
+          background-color: #ab8139; /* Keeping original blue per image */
           color: #000;
           padding: 10px 15px;
           font-size: 1rem;
@@ -381,7 +381,7 @@
       .feature-icon {
           font-size: 3rem;
           margin-bottom: 20px;
-          color: #aa8038; /* Your requested color */
+          color: #ab8139; /* Your requested color */
       }
 
       .feature-title {
@@ -472,12 +472,12 @@
             transition: 0.3s;
         }
         .btn-link-custom:hover {
-            background: #aa8038; /* Your requested color */
+            background: #ab8139; /* Your requested color */
             color: #fff;
         }
 
         .icon-box { font-size: 2.5rem; margin-bottom: 20px; }
-        .text-custom { color: #aa8038; }
+        .text-custom { color: #ab8139; }
   </style> 
 
   <section class="section-bg">
@@ -562,7 +562,7 @@
         .stat-value {
             font-size: 2.5rem;
             font-weight: 700;
-            color: #aa8038; /* Requested color applied */
+            color: #ab8139; /* Requested color applied */
             margin-bottom: 5px;
         }
         
@@ -654,7 +654,7 @@
 
       /* Icon styling with custom color */
       .social-links a { color: #555; margin: 0 5px; transition: color 0.3s; }
-      .social-links a:hover { color: #aa8038; } /* Requested color */
+      .social-links a:hover { color: #ab8139; } /* Requested color */
 
         /* Container for social links - always takes up space */
       .social-links {
@@ -682,7 +682,7 @@
           transition: color 0.3s; 
           font-size: 1.2rem;
       }
-      .social-links a:hover { color: #aa8038; }
+      .social-links a:hover { color: #ab8139; }
   </style>
 
   <section class="team-section">

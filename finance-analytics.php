@@ -71,7 +71,7 @@ function fin_icon($icons, $key)
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -95,7 +95,7 @@ function fin_icon($icons, $key)
     }
 
     .btn-outline-dark:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
@@ -136,7 +136,7 @@ function fin_icon($icons, $key)
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 600;
         letter-spacing: 0.02em;
@@ -145,7 +145,7 @@ function fin_icon($icons, $key)
     .fin-hero-dot {
         width: 6px;
         height: 6px;
-        background: #b38f51;
+        background: #ab8139;
         border-radius: 50%;
         display: inline-block;
     }
@@ -193,7 +193,7 @@ function fin_icon($icons, $key)
     }
 
     .fin-meta-number {
-        color: #b38f51;
+        color: #ab8139;
         font-size: 25px;
         font-weight: 700;
         line-height: 1.2;
@@ -320,7 +320,7 @@ function fin_icon($icons, $key)
     left: 12%;
     right: 12%;
     height: 1px;
-    border-top: 1px dashed #b38f51;
+    border-top: 1px dashed #ab8139;
     opacity: 0.85;
     z-index: 0;
 }
@@ -345,10 +345,10 @@ function fin_icon($icons, $key)
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #b38f51;
+    border: 1px solid #ab8139;
     border-radius: 50%;
     background: #fff;
-    color: #b38f51;
+    color: #ab8139;
     box-shadow: 0 5px 16px rgba(7, 13, 36, 0.07);
     transition:
         background 0.25s ease,
@@ -382,7 +382,7 @@ function fin_icon($icons, $key)
 }
 
 .pipeline-node:hover .pn-circle {
-    background: #b38f51;
+    background: #ab8139;
     color: #fff;
     box-shadow: 0 8px 22px rgba(179, 143, 81, 0.22);
 }
@@ -409,7 +409,7 @@ function fin_icon($icons, $key)
 }
 
 .system-card:hover {
-    border-color: #b38f51;
+    border-color: #ab8139;
     box-shadow: 0 14px 32px rgba(7, 13, 36, 0.07);
     transform: translateY(-2px);
 }
@@ -425,7 +425,7 @@ function fin_icon($icons, $key)
     border: 1px solid #e7dfd1;
     border-radius: 10px;
     background: #f8f5ef;
-    color: #b38f51;
+    color: #ab8139;
 }
 
 .sc-icon svg {
@@ -442,7 +442,7 @@ function fin_icon($icons, $key)
 .sc-abbr {
     display: block;
     margin-bottom: 6px;
-    color: #b38f51;
+    color: #ab8139;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.035em;
@@ -482,7 +482,7 @@ function fin_icon($icons, $key)
 }
 
 .sc-stat-value {
-    color: #b38f51;
+    color: #ab8139;
     font-size: 20px;
     font-weight: 700;
     line-height: 1.2;
@@ -521,14 +521,14 @@ function fin_icon($icons, $key)
 }
 
 .sc-arrow {
-    color: #b38f51;
+    color: #ab8139;
     font-size: 1rem;
     margin-top: 10px;
 }
 
 .sc-view-btn:hover {
-    border-color: #b38f51;
-    background: #b38f51;
+    border-color: #ab8139;
+    background: #ab8139;
     color: #fff;
 }
 
@@ -739,7 +739,7 @@ function fin_icon($icons, $key)
     }
 
     .system-card:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         box-shadow: 0 24px 55px -30px rgba(10, 19, 48, .25);
     }
 
@@ -763,7 +763,7 @@ function fin_icon($icons, $key)
     .sc-body .sc-abbr {
         font-size: 1rem;
         font-weight: 700;
-        color: #b38f51;
+        color: #ab8139;
         text-transform: uppercase;
         letter-spacing: .06em;
         display: block;
@@ -819,7 +819,7 @@ function fin_icon($icons, $key)
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58);
+        background: linear-gradient(135deg, var(--light-blue), #152a58);
         border-radius: 26px;
         padding: 52px 48px;
         display: flex;
@@ -1044,7 +1044,7 @@ function fin_icon($icons, $key)
 <section class="container" style="padding-top:0;">
     <div class="careers">
         <div class="careers-copy">
-            <span class="eyebrow" style="color:#b38f51;">Not Sure Where To Start?</span>
+            <span class="eyebrow" style="color:#ab8139;">Not Sure Where To Start?</span>
             <h2>Tell us where your finance stack breaks down</h2>
             <p>Book a discovery call and we'll tell you honestly which piece to fix first, and whether it needs all four or just one.</p>
         </div>

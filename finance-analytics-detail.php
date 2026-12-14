@@ -84,7 +84,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .btn-gold {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
         }
 
@@ -171,7 +171,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             left: 0;
             width: 100%;
             height: 3px;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         /* Subtle grid texture */
@@ -233,7 +233,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             border: 1px solid rgba(255, 255, 255, .18);
             border-radius: 18px;
             background: #00000011;
-            color: #b38f51;
+            color: #ab8139;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, .04);
         }
@@ -261,7 +261,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             line-height: 1.3;
             letter-spacing: .18em;
             text-transform: uppercase;
-            color: #b38f51;
+            color: #ab8139;
         }
 
         /* Heading */
@@ -312,7 +312,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             height: 6px;
 
             border-radius: 50%;
-            background: #b38f51;
+            background: #ab8139;
         }
 
         /* ==========================================
@@ -346,7 +346,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             letter-spacing: -.045em;
             white-space: nowrap;
 
-            color: #b38f51;
+            color: #ab8139;
         }
 
         /* Stat description */
@@ -586,7 +586,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .sidebar-cta {
-            background: #070d24;
+            background: var(--light-blue);
             color: #fff;
         }
 
@@ -640,7 +640,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .benefit-head .dot {
             width: 8px;
             height: 8px;
-            background: #b38f51;
+            background: #ab8139;
             border-radius: 50%;
             display: inline-block;
         }
@@ -689,7 +689,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             height: 50px;
             background: #f7f4ee;
             border-radius: 10px;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1rem;
             font-weight: 700;
             margin-bottom: 18px;
@@ -723,12 +723,12 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             .benefit-card:hover {
                 transform: translateY(-4px);
-                border-color: #b38f51;
+                border-color: #ab8139;
                 box-shadow: 0 14px 35px rgba(7, 13, 36, 0.06);
             }
 
             .benefit-card:hover .b-num {
-                background: #b38f51;
+                background: #ab8139;
                 color: #ffffff;
             }
 
@@ -828,7 +828,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .implementation-head .dot {
             width: 8px;
             height: 8px;
-            background: #b38f51;
+            background: #ab8139;
             border-radius: 50%;
         }
 
@@ -903,7 +903,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             align-items: center;
             justify-content: center;
 
-            border: 2px solid #b38f51;
+            border: 2px solid #ab8139;
             border-radius: 50%;
 
             background: #ffffff;
@@ -961,13 +961,13 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         @media (hover: hover) and (pointer: fine) {
 
             .timeline-item:hover .timeline-body {
-                border-color: #b38f51;
+                border-color: #ab8139;
                 box-shadow: 0 10px 28px rgba(7, 13, 36, 0.05);
                 transform: translateY(-2px);
             }
 
             .timeline-item:hover .timeline-num {
-                background: #b38f51;
+                background: #ab8139;
                 color: #ffffff;
             }
 
@@ -1094,7 +1094,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #b38f51;
+            color: #ab8139;
             background: #f3ede3;
             border-radius: 14px;
         }
@@ -1118,7 +1118,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 18px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 12px;
             font-weight: 700;
@@ -1200,7 +1200,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 5px;
             height: 100%;
 
-            background: #b38f51;
+            background: #ab8139;
             border-radius: 0 20px 20px 0;
         }
 
@@ -1288,7 +1288,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .faq-item.open .faq-q .plus {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
             transform: rotate(45deg);
         }
@@ -1387,7 +1387,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             align-items: center;
             justify-content: center;
 
-            color: #b38f51;
+            color: #ab8139;
             background: #f3eadb;
 
             border-radius: 13px;
@@ -1446,7 +1446,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 9px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 13px;
             font-weight: 700;
@@ -1494,7 +1494,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             .related-card:hover {
                 color: #070d24;
 
-                border-color: #b38f51;
+                border-color: #ab8139;
 
                 box-shadow: 0 18px 40px rgba(7, 13, 36, 0.07);
 
@@ -1503,19 +1503,19 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             .related-card:hover .r-icon {
                 color: #fff;
-                background: #b38f51;
+                background: #ab8139;
             }
 
             .related-card:hover .related-arrow {
                 opacity: 1;
-                color: #b38f51;
+                color: #ab8139;
                 background: #f7f1e7;
 
                 transform: translate(0, 0);
             }
 
             .related-card:hover .related-link-text {
-                color: #b38f51;
+                color: #ab8139;
             }
 
             .related-card:hover .related-link-text svg {
@@ -1592,10 +1592,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             padding: 52px 48px;
 
-            background:
-                linear-gradient(110deg,
-                    #070d24 0%,
-                    #101d42 100%);
+            background:var(--light-blue);
 
             border-radius: 24px;
 
@@ -1619,7 +1616,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 15px;
 
-            color: #b38f51;
+            color: #fff;
 
             font-size: 14px;
             font-weight: 500;
@@ -1632,7 +1629,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             flex-shrink: 0;
 
-            background: #b38f51;
+            background: #fff;
             border-radius: 50%;
         }
 

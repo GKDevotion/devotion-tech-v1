@@ -385,7 +385,7 @@
                   <h3>Our Story</h3>
                   <p>Concept Infoway is a leading Microsoft Certified Offshore Development Company. With a solid team of 140+ IT professionals, specializing in different domains, we provide premium quality solutions that actually bring value to our clients' business.</p>
                   <p>Established and started operation in 2000, Concept Infoway today has a thriving presence in the United States, United Kingdom, and Australia.</p>
-                  <button class="btn btn-explore-company"><a href="about.php" class="text-decoration-none" style="color: #aa8038;">Explore More</a></button>
+                  <button class="btn btn-explore-company"><a href="about.php" class="text-decoration-none" style="color: #ab8139;">Explore More</a></button>
                 </div>
 
                 <!-- Middle links --> 
@@ -447,7 +447,7 @@
 
                     .mega-side-company{
                       flex:0 0 34%;
-                      background:linear-gradient(160deg,#aa8038 0%, #c9a05f 100%);
+                      background:linear-gradient(160deg,#ab8139 0%, #c9a05f 100%);
                       color:#fff;
                       border-radius: 15px;
                       padding:40px 34px;
@@ -487,7 +487,7 @@
                       font-size:.95rem;
                       transition:.2s;
                     }
-                    .mega-links-company a:hover{ color:#aa8038; padding-left:6px; }
+                    .mega-links-company a:hover{ color:#ab8139; padding-left:6px; }
 
                     .mega-content-company{
                       flex:1;
@@ -496,7 +496,7 @@
                     .mega-content-company h4{ font-weight:800; color:#1f2733; margin-bottom:14px;}
                     .mega-content-company p{ color:#5b6472; font-size:.94rem; line-height:1.7; margin-bottom:22px;}
                     .btn-team{
-                      background:linear-gradient(90deg,#aa8038,#c9a05f);
+                      background:linear-gradient(90deg,#ab8139,#c9a05f);
                       border:none;
                       color:#fff;
                       font-weight:700;
@@ -534,7 +534,7 @@
                     }
                     .dropdown-menu.simple a:hover{
                       background:#faf3e6;
-                      color:#aa8038;
+                      color:#ab8139;
                     }
 
                   </style>

@@ -98,7 +98,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         }
 
         .btn-gold {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
         }
 
@@ -181,7 +181,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             left: 0;
             width: 100%;
             height: 3px;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         .sys-hero .container {
@@ -232,7 +232,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             border-radius: 17px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             background:
                 linear-gradient(145deg,
@@ -272,7 +272,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             margin-bottom: 6px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 1.2rem;
             font-weight: 700;
@@ -290,7 +290,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             border-radius: 50%;
 
-            background: #b38f51;
+            background: #ab8139;
 
             box-shadow:
                 0 0 0 4px rgba(179, 143, 81, 0.09),
@@ -369,7 +369,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 ========================================================= */
 
         .sys-hero-stat strong {
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: clamp(32px, 4vw, 43px);
             line-height: 1;
@@ -646,7 +646,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             margin-bottom: 14px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 11px;
             font-weight: 700;
@@ -696,7 +696,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             border-radius: 50%;
 
-            background: #b38f51;
+            background: #ab8139;
 
             box-shadow:
                 0 0 0 4px rgba(179, 143, 81, 0.09);
@@ -716,7 +716,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         }
 
         .tool-section-heading h2 span {
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .tool-section-heading p {
@@ -779,7 +779,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .feature-number {
             width: 35px;
             flex-shrink: 0;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 600;
             letter-spacing: 0.7px;
@@ -843,7 +843,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             margin-left: 15px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             opacity: 0;
 
@@ -926,7 +926,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .integration-chip:hover {
             transform: translateY(-2px);
 
-            border-color: #b38f51;
+            border-color: #ab8139;
 
             background: #ffffff;
         }
@@ -939,7 +939,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             align-items: center;
             justify-content: center;
 
-            color: #b38f51;
+            color: #ab8139;
 
             border-radius: 50%;
 
@@ -995,7 +995,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .tools-label {
             display: block;
             margin-bottom: 5px;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1rem;
             font-weight: 600;
             letter-spacing: 1.4px;
@@ -1069,7 +1069,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             background: #f5f1e9;
 
             box-shadow:
-                inset 3px 0 0 #b38f51;
+                inset 3px 0 0 #ab8139;
         }
 
         .sidebar-tool-name {
@@ -1135,14 +1135,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             border-radius: 17px;
 
-            background:
-                radial-gradient(circle at 100% 0%,
-                    rgba(179, 143, 81, 0.16),
-                    transparent 40%),
-                linear-gradient(145deg,
-                    #030609 0%,
-                    #090e1b 55%,
-                    #101e3d 100%);
+            background: var(--light-blue);
 
             border: 1px solid rgba(255, 255, 255, 0.08);
 
@@ -1176,7 +1169,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .cta-mini-label {
             display: block;
             margin-bottom: 10px;
-            color: #b38f51;
+            color: #fff;
             font-size: 1rem;
             font-weight: 700;
             letter-spacing: 1.4px;
@@ -1219,7 +1212,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             font-size: 1rem;
             font-weight: 600;
             border-radius: 9px;
-            background: #b38f51;
+            background: #ab8139;
             box-shadow: 0 8px 20px rgba(179, 143, 81, 0.16);
             transition:
                 background 0.2s ease,
@@ -1482,7 +1475,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #b38f51;
+            background: #ab8139;
             box-shadow:
                 0 0 0 4px rgba(179, 143, 81, 0.10);
         }
@@ -1502,7 +1495,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         }
 
         .benefit-section-head h2 span {
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .benefit-section-head>p {
@@ -1610,7 +1603,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #b38f51;
+            color: #ab8139;
             border: 1px solid #e9dfcf;
             border-radius: 50%;
             opacity: 0;
@@ -1672,7 +1665,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             border-radius: 10px;
 
-            background: #b38f51;
+            background: #ab8139;
 
             transition: width 0.35s ease;
         }
@@ -1853,10 +1846,10 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             background:
                 linear-gradient(to bottom,
-                    #b38f51 0%,
+                    #ab8139 0%,
                     #e8dfd0 18%,
                     #e8dfd0 82%,
-                    #b38f51 100%);
+                    #ab8139 100%);
         }
 
 
@@ -1901,7 +1894,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             background: #ffffff;
 
-            border: 1px solid #b38f51;
+            border: 1px solid #ab8139;
 
             border-radius: 50%;
         }
@@ -1968,7 +1961,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             border-radius: 5px;
 
-            background: #b38f51;
+            background: #ab8139;
 
             transform: scaleY(0);
 
@@ -1998,7 +1991,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .implementation-step-label {
             display: block;
             margin-bottom: 7px;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1rem;
             font-weight: 700;
             letter-spacing: 1.2px;
@@ -2049,7 +2042,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             align-items: center;
             justify-content: center;
 
-            color: #b38f51;
+            color: #ab8139;
 
             border: 1px solid #e9e1d5;
 
@@ -2243,7 +2236,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .testimonial-card .quote-mark {
             font-family: Georgia, serif;
             font-size: 2.8rem;
-            color: #b38f51;
+            color: #ab8139;
             line-height: 1;
             flex: none;
         }
@@ -2305,7 +2298,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         }
 
         .faq-item.open .faq-q .plus {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
             transform: rotate(45deg);
         }
@@ -2444,7 +2437,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             height: 2px;
 
-            background: #b38f51;
+            background: #ab8139;
 
             border-radius: 4px 4px 0 0;
 
@@ -2501,7 +2494,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
             align-items: center;
             justify-content: center;
 
-            color: #a57f43;
+            color: #ab8139;
 
             background: #f5ecdc;
 
@@ -2523,9 +2516,9 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
         .related-card:hover .r-icon {
             color: #ffffff;
 
-            background: #b38f51;
+            background: #ab8139;
 
-            border-color: #b38f51;
+            border-color: #ab8139;
 
             transform: translateY(-2px);
         }
@@ -2571,7 +2564,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
             transform: translate(0, 0);
 
-            color: #b38f51;
+            color: #ab8139;
 
             border-color: rgba(179, 143, 81, 0.4);
 
@@ -2622,7 +2615,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 ========================================================= */
 
         .related-card:focus-visible {
-            outline: 2px solid #b38f51;
+            outline: 2px solid #ab8139;
             outline-offset: 3px;
         }
 
@@ -2757,7 +2750,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
 
         /* CTA */
         .careers {
-            background: linear-gradient(135deg, #000, #152a58);
+            background: linear-gradient(135deg, var(--light-blue), #152a58);
             border-radius: 26px;
             padding: 52px 48px;
             display: flex;
@@ -3441,7 +3434,7 @@ $otherTools = array_values(array_filter($tools, function ($t) use ($tool) {
     <section class="container" style="padding-top:100px;">
         <div class="careers">
             <div class="careers-copy">
-                <span class="eyebrow" style="color:#b38f51;">Ready When You Are</span>
+                <span class="eyebrow" style="color:#ab8139;">Ready When You Are</span>
                 <h2>Let's talk about your <?php echo htmlspecialchars($tool['abbr']); ?> setup</h2>
                 <p>Book a discovery call and we'll tell you honestly whether we're the right fit — no obligation, no generic pitch deck.</p>
             </div>

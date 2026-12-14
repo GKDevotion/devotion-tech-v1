@@ -21,7 +21,7 @@ if (!isset($siteBase)) {
     .footer-logo-icon {
       width: 42px;
       height: 42px;
-      background-color: #aa8038;
+      background-color: #ab8139;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -73,8 +73,8 @@ if (!isset($siteBase)) {
       transition: border-color 0.2s, color 0.2s, background 0.2s;
     }
     .social-btn:hover {
-      border-color: #aa8038;
-      color: #aa8038;
+      border-color: #ab8139;
+      color: #ab8139;
       background: rgba(170,128,56,0.1);
     }
 
@@ -111,7 +111,7 @@ if (!isset($siteBase)) {
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background-color: #aa8038;
+      background-color: #ab8139;
     }
     .footer-services li:hover {
       color: #000;
@@ -128,7 +128,7 @@ if (!isset($siteBase)) {
       width: 44px;
       height: 44px;
       border-radius: 50%;
-      background-color: #aa8038;
+      background-color: #ab8139;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -194,7 +194,7 @@ if (!isset($siteBase)) {
       transition: background 0.2s, color 0.2s;
     }
     .newsletter-btn:hover {
-      background: #aa8038;
+      background: #ab8139;
       color: #fff;
     }
 
@@ -212,7 +212,7 @@ if (!isset($siteBase)) {
       transition: color 0.2s;
     }
     .footer-nav-link:last-child { margin-right: 0; }
-    .footer-nav-link:hover { color: #aa8038; }
+    .footer-nav-link:hover { color: #ab8139; }
     .footer-copy {
       color: #fff;
       font-size: 1rem;

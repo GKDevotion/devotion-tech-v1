@@ -3,6 +3,10 @@
     *::after {
       box-sizing: border-box;
     }
+
+    :root {
+      --light-blue: #3b5489;
+    }
  
     body {
       font-family: 'Poppins', sans-serif;
@@ -162,7 +166,7 @@
     }
 
     .btn-consult:hover {
-      background: #aa8038;
+      background: #ab8139;
       color: #fff;
     }
 
@@ -252,15 +256,15 @@
 
     .mega-item:hover {
       /* background: #f0f9fb;  */
-      color: #aa8038;
+      color: #ab8139;
     }
 
     .mega-item:hover .mega-icon {
-      border-color: #aa8038;
+      border-color: #ab8139;
     }
 
     .mega-item:hover .mega-icon svg {
-      stroke: #aa8038;
+      stroke: #ab8139;
     }
 
     .mega-icon {
@@ -318,7 +322,7 @@
     }
 
     .integration-item:hover {
-      color: #aa8038;
+      color: #ab8139;
     }
 
     .int-dot {
@@ -381,7 +385,7 @@
       width: 9px;
       height: 9px;
       border-radius: 50%;
-      background: #aa8038;
+      background: #ab8139;
       display: inline-block;
     }
 
@@ -401,7 +405,7 @@
     }
 
     .btn-primary-custom {
-      background-color: #aa8038;
+      background-color: #ab8139;
       border: none;
       color: #fff;
       font-weight: 600;
@@ -416,14 +420,14 @@
     }
 
     .btn-primary-custom:hover {
-      background-color: #aa8038;
+      background-color: #ab8139;
       color: #fff;
     }
 
     .btn-outline-custom {
       background: transparent;
-      border: 1.5px solid #aa8038;
-      color: #aa8038;
+      border: 1.5px solid #ab8139;
+      color: #ab8139;
       font-weight: 600;
       padding: 12px 24px;
       border-radius: 8px;
@@ -436,8 +440,8 @@
     }
 
     .btn-outline-custom:hover {
-      border-color: #aa8038;
-      background: #aa8038;
+      border-color: #ab8139;
+      background: #ab8139;
       color: #fff;
     }
 

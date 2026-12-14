@@ -23,7 +23,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 
 <style>
     :root {
-        --gold: #b38f51;
+        --gold: #ab8139;
         --gold-dark: #8f7040;
         --navy: #070d24;
         --navy-soft: #152a58;
@@ -165,7 +165,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.2rem;
         font-weight: 700;
         letter-spacing: 2px;
@@ -176,7 +176,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
     .app-eyebrow-dot {
         width: 7px;
         height: 7px;
-        background: #b38f51;
+        background: #ab8139;
         border-radius: 50%;
         flex-shrink: 0;
     }
@@ -192,7 +192,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 
     .app-hero h1 span {
         display: block;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .app-hero p {
@@ -219,9 +219,9 @@ $apps = array_values(array_filter($portfolio, function ($p) {
         align-items: center;
         gap: 18px;
 
-        background: #b38f51;
+        background: #ab8139;
         color: #ffffff;
-        border: 1px solid #b38f51;
+        border: 1px solid #ab8139;
 
         padding: 15px 22px;
         border-radius: 9px;
@@ -241,7 +241,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 
     .app-hero .btn-outline-light:hover {
         color: #FFFFFF;
-        border-color: #B38F51;
+        border-color: #ab8139;
     }
 
 
@@ -271,12 +271,12 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 
     .app-hero-link span {
         font-size: 20px;
-        color: #b38f51;
+        color: #ab8139;
         transition: transform 0.25s ease;
     }
 
     .app-hero-link:hover {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .app-hero-link:hover span {
@@ -353,7 +353,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
         width: 7px;
         height: 7px;
         border-radius: 50%;
-        background: #b38f51;
+        background: #ab8139;
     }
 
     /* Screen */
@@ -385,13 +385,13 @@ $apps = array_values(array_filter($portfolio, function ($p) {
         justify-content: center;
         border-radius: 14px;
         background: #fff;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.2rem;
         margin-bottom: 22px;
     }
 
     .screen-label {
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 600;
         letter-spacing: 1px;
@@ -454,7 +454,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
     }
 
     .floating-app-stat strong span {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .floating-app-stat small {
@@ -750,7 +750,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+        background: linear-gradient(135deg, var(--light-blue), var(--navy-soft));
         border-radius: 26px;
         padding: 52px 48px;
         display: flex;
@@ -1024,12 +1024,12 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 <style>
     /* =========================================================
    DEVOTION APP SHOWCASE
-   Primary: #b38f51
+   Primary: #ab8139
    Font: Poppins
    ========================================================= */
 
 :root {
-    --devotion-gold: #b38f51;
+    --devotion-gold: #ab8139;
     --devotion-gold-dark: #967536;
     --devotion-gold-light: #d7c09a;
 
@@ -1588,7 +1588,7 @@ $apps = array_values(array_filter($portfolio, function ($p) {
 <section class="container" style="padding-top:0;">
     <div class="careers">
         <div class="careers-copy">
-            <span class="eyebrow" style="color:var(--gold);">Building An App?</span>
+            <span class="eyebrow" style="color:#fff;">Building An App?</span>
             <h2>Let's talk about what "reliable" needs to mean for yours</h2>
             <p>Book a discovery call and we'll tell you honestly what platform and architecture fits your users' real conditions.</p>
         </div>

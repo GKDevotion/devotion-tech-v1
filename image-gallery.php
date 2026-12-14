@@ -93,8 +93,8 @@
 
     .pill.active,
     .pill:hover {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -131,7 +131,7 @@
 
     .slide-cat {
         display: inline-block;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         font-size: 1rem;
         font-weight: 800;
@@ -167,7 +167,7 @@
     }
 
     .swiper-pagination-bullet-active {
-        background: #aa8038;
+        background: #ab8139;
         opacity: 1;
     }
 
@@ -217,7 +217,7 @@
     .gitem-cat {
         display: inline-block;
         align-self: flex-start;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         font-size: 1rem;
         font-weight: 800;
@@ -261,22 +261,22 @@
     .load-more {
         display: inline-block;
         padding: 14px 34px;
-        border: 1.5px solid #aa8038;
-        color: #aa8038;
+        border: 1.5px solid #ab8139;
+        color: #ab8139;
         border-radius: 8px;
         font-weight: 700;
         font-size: 14px;
     }
 
     .load-more:hover {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
     }
 
     /* STATS BAND */
     .stats-band {
         background: #fff;
-        border: 1px solid #aa8038;
+        border: 1px solid #ab8139;
         color: #fff;
         border-radius: 16px;
         padding: 46px 40px;
@@ -309,7 +309,7 @@
         font-size: 30px;
         margin-bottom: 10px;
         font-weight: 800;
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .stat span {
@@ -320,7 +320,7 @@
 
     /* CTA */
     .cta-band {
-        background: linear-gradient(135deg, #aa8038, #8a672c);
+        background: linear-gradient(135deg, #ab8139, #8a672c);
         border-radius: 16px;
         padding: 56px 48px;
         text-align: center;

@@ -29,7 +29,7 @@ include_once('elements/header.php');
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -73,7 +73,7 @@ include_once('elements/header.php');
 
     /* ---------- KB HERO WITH SEARCH ---------- */
     .kb-hero {
-        background: linear-gradient(160deg, #070d24 10%, #0d1a3d 60%, #152a58 100%);
+        background: linear-gradient(160deg, var(--light-blue) 10%, #0d1a3d 60%, #152a58 100%);
         padding: 84px 24px 100px;
         text-align: center;
         position: relative;
@@ -133,7 +133,7 @@ include_once('elements/header.php');
 
     .kb-search button {
         border: none;
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
         font-weight: 600;
         font-size: .9rem;
@@ -167,8 +167,8 @@ include_once('elements/header.php');
     }
 
     .kb-trending a:hover {
-        color: #b38f51;
-        border-color: #b38f51;
+        color: #ab8139;
+        border-color: #ab8139;
     }
 
     /* ---------- QUICK TOPIC TILES (overlapping hero) ---------- */
@@ -196,7 +196,7 @@ include_once('elements/header.php');
     .topic-tile:hover {
         transform: translateY(-5px);
         box-shadow: 0 20px 45px -20px rgba(10, 19, 48, .28);
-        border-color: #b38f51;
+        border-color: #ab8139;
     }
 
     .topic-tile .ico {
@@ -303,7 +303,7 @@ include_once('elements/header.php');
         height: 42px;
         border-radius: 12px;
         background: #070d24;
-        color: #b38f51;
+        color: #fff;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -344,7 +344,7 @@ include_once('elements/header.php');
     }
 
     .article-row:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         transform: translateX(3px);
     }
 
@@ -380,7 +380,7 @@ include_once('elements/header.php');
     }
 
     .article-row:hover .a-arrow {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -407,7 +407,7 @@ include_once('elements/header.php');
         height: 52px;
         border-radius: 14px;
         background: #070d24;
-        color: #b38f51;
+        color: #fff;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -443,7 +443,7 @@ include_once('elements/header.php');
     }
 
     .btn-outline-dark2:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
         background: #fff;
     }

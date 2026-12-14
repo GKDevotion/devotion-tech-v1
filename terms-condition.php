@@ -247,7 +247,7 @@
   }
 
   .info-card h4 {
-    color: #aa8038;
+    color: #ab8139;
     font-size: 1rem;
     font-weight: 700;
     margin-bottom: 6px;

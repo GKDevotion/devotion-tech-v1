@@ -108,7 +108,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         }
 
         .btn-gold {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
         }
 
@@ -168,7 +168,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             display: flex;
             align-items: center;
             overflow: hidden;
-            background-image: url('../d-tech/assets/images/service-hero-bg.jpg');
+            background-image: url('<?php echo $siteBase; ?>/assets/images/service-hero-bg.jpg');
             background-size: cover;
             background-position: center;
             color: #FFFFFF;
@@ -223,7 +223,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, 0.08),
                 0 12px 30px rgba(0, 0, 0, 0.15);
-            color: #B38F51;
+            color: #ab8139;
             backdrop-filter: blur(10px);
         }
 
@@ -268,7 +268,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             width: 22px;
             height: 2px;
             border-radius: 20px;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         /* Heading */
@@ -307,7 +307,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         /* Value */
         .tech-hero-stat strong {
             display: block;
-            color: #B38F51;
+            color: #ab8139;
             font-size: clamp(30px, 3vw, 42px);
             font-weight: 700;
             line-height: 1.1;
@@ -331,7 +331,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             left: 35px;
             width: 40px;
             height: 2px;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         /* =========================================
@@ -520,13 +520,13 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         .tech-overview {
             margin-bottom: 35px;
             padding-left: 20px;
-            border-left: 3px solid #B38F51;
+            border-left: 3px solid #ab8139;
         }
 
         .tech-overview-label {
             display: block;
             margin-bottom: 10px;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 700;
             letter-spacing: 1.4px;
@@ -566,12 +566,12 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         .tech-stack-heading h2 {
             margin: 20px 0 14px;
-            color: #070D24;
+            color: #070d24;
             font-size: clamp(30px, 3.2vw, 43px);
             font-weight: 700;
             line-height: 1.2;
@@ -613,7 +613,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             justify-content: center;
             border-radius: 12px;
             background: #F5F0E7;
-            color: #B38F51;
+            color: #ab8139;
         }
 
         .stack-summary-icon svg {
@@ -667,7 +667,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         }
 
         .stack-index {
-            color: #B38F51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 600;
             letter-spacing: 0.5px;
@@ -706,7 +706,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             width: var(--stack-level, 0%);
             height: 100%;
             border-radius: inherit;
-            background: #b38f51;
+            background: #ab8139;
             transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
@@ -799,7 +799,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             justify-content: center;
             border-radius: 9px;
             background: #F5F0E7;
-            color: #B38F51;
+            color: #ab8139;
         }
 
         .sidebar-heading-icon svg {
@@ -869,18 +869,18 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             background: linear-gradient(100deg, #F7F3EC, #FBF9F5);
             color: #07112E;
             font-weight: 600;
-            box-shadow: inset 3px 0 0 #B38F51;
+            box-shadow: inset 3px 0 0 #ab8139;
         }
 
         .tech-sidebar-nav a.active .tech-nav-dot {
-            background: #B38F51;
+            background: #ab8139;
         }
 
         .tech-sidebar-nav a.active .tech-nav-arrow {
             opacity: 1;
             font-size: 1.2rem;
             transform: translateX(0);
-            color: #B38F51;
+            color: #ab8139;
         }
 
         /* Hover */
@@ -891,7 +891,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         }
 
         .tech-sidebar-nav a:hover .tech-nav-dot {
-            background: #B38F51;
+            background: #ab8139;
         }
 
         .tech-sidebar-nav a:hover .tech-nav-arrow {
@@ -908,7 +908,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             padding: 27px 24px 24px;
             border: 1px solid rgba(255, 255, 255, 0.14);
             border-radius: 17px;
-            background: #000;
+            background: var(--light-blue);
             color: #FFFFFF;
             overflow: hidden;
             box-shadow: 0 12px 35px rgba(7, 13, 36, 0.10);
@@ -985,7 +985,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             gap: 12px;
             padding: 14px 17px;
             border-radius: 10px;
-            background: #B38F51;
+            background: #ab8139;
             color: #FFFFFF;
             font-size: 1rem;
             font-weight: 700;
@@ -1195,7 +1195,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             line-height: 1.2;
             font-weight: 700;
             letter-spacing: -1.1px;
-            color: #070D24;
+            color: #070d24;
         }
 
         .tech-usecases-header p {
@@ -1249,7 +1249,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             border-radius: 13px;
             background: #fff;
             border: 1px solid #E6D5B7;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 700;
             letter-spacing: 0.3px;
@@ -1265,7 +1265,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             border-radius: 50%;
             background: #FAF9F6;
             border: 1px solid #EEE7DB;
-            color: #B38F51;
+            color: #ab8139;
             transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
         }
 
@@ -1281,7 +1281,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .usecase-card h4 {
             margin: 0 0 13px;
-            color: #070D24;
+            color: #070d24;
             font-size: 1.4rem;
             font-weight: 600;
             line-height: 1.4;
@@ -1301,7 +1301,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             height: 3px;
             margin-top: 25px;
             border-radius: 10px;
-            background: #B38F51;
+            background: #ab8139;
             transition: width 0.3s ease;
         }
 
@@ -1317,7 +1317,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             }
 
             .usecase-card:hover .uc-arrow {
-                background: #B38F51;
+                background: #ab8139;
                 color: #FFFFFF;
                 transform: rotate(45deg);
             }
@@ -1406,7 +1406,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .tech-process-header h2 {
             margin: 0 0 15px;
-            color: #070D24;
+            color: #070d24;
             font-size: clamp(30px, 3vw, 43px);
             font-weight: 700;
             line-height: 1.2;
@@ -1441,7 +1441,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             top: 27px;
             bottom: 27px;
             width: 1px;
-            background: linear-gradient(to bottom, #B38F51, #E5DED2 90%);
+            background: linear-gradient(to bottom, #ab8139, #E5DED2 90%);
         }
 
         /* =========================================
@@ -1468,7 +1468,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             justify-content: center;
             border-radius: 50%;
             background: #FFFFFF;
-            border: 1px solid #B38F51;
+            border: 1px solid #ab8139;
             box-shadow: 0 0 0 7px #FAF9F6;
         }
 
@@ -1506,7 +1506,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         /* Step label */
         .tech-process-step {
-            color: #B38F51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 600;
             letter-spacing: 1.1px;
@@ -1522,7 +1522,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             border-radius: 50%;
             background: #FAF9F6;
             border: 1px solid #EEE5D7;
-            color: #B38F51;
+            color: #ab8139;
             transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
         }
 
@@ -1536,7 +1536,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         ========================================= */
         .tech-process-card h4 {
             margin: 0 0 10px;
-            color: #070D24;
+            color: #070d24;
             font-size: 1.2rem;
             font-weight: 600;
             line-height: 1.4;
@@ -1566,7 +1566,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             width: 45px;
             height: 3px;
             border-radius: 10px;
-            background: #B38F51;
+            background: #ab8139;
             transition: width 0.3s ease;
         }
 
@@ -1589,7 +1589,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             }
 
             .tech-process-card:hover .tech-process-arrow {
-                background: #B38F51;
+                background: #ab8139;
                 color: #FFFFFF;
                 transform: rotate(45deg);
             }
@@ -1718,7 +1718,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .tech-projects-header h2 {
             margin: 0 0 15px;
-            color: #070D24;
+            color: #070d24;
             font-size: clamp(30px, 3vw, 42px);
             font-weight: 700;
             line-height: 1.2;
@@ -1770,7 +1770,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             border-radius: 14px;
             background: #F6F0E6;
             border: 1px solid #E9DCC7;
-            color: #B38F51;
+            color: #ab8139;
         }
 
         .project-type-icon svg {
@@ -1789,7 +1789,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         .project-type-number {
             display: block;
             margin-bottom: 10px;
-            color: #B38F51;
+            color: #ab8139;
             font-size: 1.5rem;
             font-weight: 600;
             letter-spacing: 1px;
@@ -1797,7 +1797,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .project-type-card h4 {
             margin: 0;
-            color: #070D24;
+            color: #070d24;
             font-size: 17px;
             font-weight: 700;
             line-height: 1.45;
@@ -1818,7 +1818,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             border-radius: 50%;
             background: #FAF9F6;
             border: 1px solid #EEE5D7;
-            color: #B38F51;
+            color: #ab8139;
             transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
         }
 
@@ -1840,7 +1840,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             }
 
             .project-type-card:hover .project-type-arrow {
-                background: #B38F51;
+                background: #ab8139;
                 color: #FFFFFF;
                 transform: rotate(45deg);
             }
@@ -1875,7 +1875,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         ========================================= */
         .testimonial-quote-icon {
             flex-shrink: 0;
-            color: #B38F51;
+            color: #ab8139;
             font-family: Georgia, serif;
             font-size: 70px;
             font-weight: 700;
@@ -1895,7 +1895,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         .testimonial-label {
             display: block;
             margin-bottom: 17px;
-            color: #B38F51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 700;
             letter-spacing: 1.2px;
@@ -1904,7 +1904,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .tech-testimonial-quote {
             margin: 0 0 25px;
-            color: #070D24;
+            color: #070d24;
             font-size: clamp(18px, 2vw, 20px);
             font-weight: 500;
             line-height: 1.65;
@@ -1927,8 +1927,8 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             align-items: center;
             justify-content: center;
             border-radius: 50%;
-            background: #070D24;
-            color: #B38F51;
+            background: #070d24;
+            color: #fff;
             font-size: 15px;
             font-weight: 700;
         }
@@ -1936,7 +1936,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         .tech-testimonial-author strong {
             display: block;
             margin-bottom: 3px;
-            color: #070D24;
+            color: #070d24;
             font-size: 14px;
             font-weight: 700;
         }
@@ -1965,7 +1965,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         .testimonial-decoration span:nth-child(2) {
@@ -2016,7 +2016,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         }
 
         .faq-item.open .faq-q .plus {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
             transform: rotate(45deg);
         }
@@ -2074,7 +2074,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .related-tech-header h2 { 
             margin: 0;
-            color: #070D24;
+            color: #070d24;
             font-size: clamp(30px, 3vw, 43px);
             line-height: 1.18;
             font-weight: 700;
@@ -2138,7 +2138,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             justify-content: center;
             border-radius: 13px;
             background: #F5EBDD;
-            color: #B38F51;
+            color: #ab8139;
             border: 1px solid rgba(179, 143, 81, 0.12);
             transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
         }
@@ -2179,7 +2179,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         .related-card h4 {
             margin: 0 0 10px;
-            color: #070D24;
+            color: #070d24;
             font-size: 1.2rem;
             line-height: 1.4;
             font-weight: 600;
@@ -2204,7 +2204,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
             right: 24px;
             bottom: 0;
             height: 3px;
-            background: #B38F51;
+            background: #ab8139;
             transform: scaleX(0);
             transform-origin: left;
             transition: transform 0.3s ease;
@@ -2220,15 +2220,15 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
         }
 
         .related-card:hover .r-icon {
-            background: #B38F51;
+            background: #ab8139;
             color: #FFFFFF;
             transform: translateY(-2px);
         }
 
         .related-card:hover .related-arrow {
-            background: #B38F51;
+            background: #ab8139;
             color: #FFFFFF;
-            border-color: #B38F51;
+            border-color: #ab8139;
             transform: translateX(3px);
         }
 
@@ -2306,7 +2306,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
 
         /* ---------- CTA ---------- */
         .careers {
-            background: linear-gradient(135deg, #070d24, #152a58);
+            background: linear-gradient(135deg, var(--light-blue), #152a58);
             border-radius: 26px;
             padding: 52px 48px;
             display: flex;
@@ -3084,7 +3084,7 @@ $otherTechnologies = array_values(array_filter($technologies, function ($t) use 
     <section class="container" style="padding-top:100px;">
         <div class="careers">
             <div class="careers-copy">
-                <span class="eyebrow" style="color:#b38f51;">Ready When You Are</span>
+                <span class="eyebrow" style="color:#fff;">Ready When You Are</span>
                 <h2>Let's talk about your <?php echo htmlspecialchars(strtolower($tech['title'])); ?> project</h2>
                 <p>Book a discovery call and we'll tell you honestly whether we're the right fit — no obligation, no generic pitch deck.</p>
             </div>

@@ -309,8 +309,8 @@ if (!isset($siteBase)) {
 <style>
   :root {
     /* Refined, slightly cooler + deeper palette for a more corporate feel */
-    --gold: #b38f51;
-    --gold-dark: #b38f51;
+    --gold: #ab8139;
+    --gold-dark: #ab8139;
     --gold-light: #d6b968;
     --gold-pale: #faf5e9;
     --ink: #1f2430;

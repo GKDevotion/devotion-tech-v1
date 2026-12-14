@@ -11,7 +11,7 @@
 <style>
 
     :root {
-        --gold: #b38f51;
+        --gold: #ab8139;
         --gold-dark: #8f7040;
         --navy: #070d24;
         --navy-soft: #152a58;
@@ -86,7 +86,7 @@
 
     /* ---------- SPLIT HERO ---------- */
     .wcu-hero {
-        background: linear-gradient(160deg, var(--navy) 10%, #0d1a3d 60%, var(--navy-soft) 100%);
+        background: linear-gradient(160deg, var(--navy) 10%, #3b5489 60%, var(--navy-soft) 100%);
         padding: 90px 0 70px;
         overflow: hidden;
     }
@@ -285,7 +285,7 @@
 
     /* ---------- BY THE NUMBERS BAND ---------- */
     .numbers-band {
-        background: var(--navy);
+        background: var(--light-blue);
         border-radius: 26px;
     }
 
@@ -386,7 +386,7 @@
 
     /* ---------- CTA ---------- */
     .careers {
-        background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+        background: linear-gradient(135deg, var(--light-blue), var(--navy-soft));
         border-radius: 26px;
         padding: 56px 48px;
         display: flex;

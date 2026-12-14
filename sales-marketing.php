@@ -58,7 +58,7 @@
  
 <style>
     :root {
-        --gold: #b38f51; --gold-dark: #8f7040; --navy: #070d24; --navy-soft: #152a58;
+        --gold: #ab8139; --gold-dark: #8f7040; --navy: #070d24; --navy-soft: #152a58;
         --border: #e8e3d6; --muted: #6c7280; --cream: #f7f4ee;
     } 
     a { text-decoration: none; color: inherit; }

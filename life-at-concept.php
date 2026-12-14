@@ -48,7 +48,7 @@ include_once('elements/header.php');
   .hero .eyebrow-line .dash {
     width: 34px;
     height: 2px;
-    background: #aa8038;
+    background: #ab8139;
   }
 
   .hero h1 {
@@ -60,7 +60,7 @@ include_once('elements/header.php');
 
   .hero h1 em {
     font-style: italic;
-    color: #aa8038;
+    color: #ab8139;
   }
 
   .hero p.lead-copy {
@@ -131,7 +131,7 @@ include_once('elements/header.php');
     position: absolute;
     top: 12%;
     left: 0;
-    background: #aa8038;
+    background: #ab8139;
     color: #fff;
     padding: .9rem 1.1rem;
     border-radius: 12px;
@@ -292,7 +292,7 @@ include_once('elements/header.php');
     width: 54px;
     height: 54px;
     border-radius: 50%;
-    background: linear-gradient(150deg, #aa8038 0%, #8a6529 100%);
+    background: linear-gradient(150deg, #ab8139 0%, #8a6529 100%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -443,8 +443,8 @@ include_once('elements/header.php');
 
   /* ===== CTA BANNER ===== */
   .join-banner {
-    background: #aa8038;
-    background: linear-gradient(120deg, #aa8038 0%, #8a6529 100%);
+    background: #ab8139;
+    background: linear-gradient(120deg, #ab8139 0%, #8a6529 100%);
     border-radius: 22px;
     padding: 3.2rem 3rem;
     color: #fff;

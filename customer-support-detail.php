@@ -91,7 +91,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .btn-gold {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
         }
 
@@ -184,7 +184,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             left: 0;
             width: 100%;
             height: 3px;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         /* ==========================================
@@ -235,7 +235,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             border: 1px solid rgba(255, 255, 255, 0.16);
             border-radius: 18px;
             background: rgba(255, 255, 255, 0.055);
-            color: #b38f51;
+            color: #ab8139;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, 0.05),
                 0 10px 30px rgba(0, 0, 0, 0.12);
@@ -267,7 +267,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             line-height: 1.3;
             letter-spacing: 0.18em;
             text-transform: uppercase;
-            color: #b38f51;
+            color: #ab8139;
         }
 
         /* Main heading */
@@ -318,7 +318,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             white-space: nowrap;
 
-            color: #b38f51;
+            color: #ab8139;
         }
 
         /* Metric label */
@@ -562,7 +562,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .sidebar-cta {
-            background: #070d24;
+            background: var(--light-blue);
             color: #fff;
         }
 
@@ -678,7 +678,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 50%;
 
-            background: #b38f51;
+            background: #ab8139;
         }
 
         /* ==========================================
@@ -736,7 +736,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 0 0 4px 4px;
 
-            background: #b38f51;
+            background: #ab8139;
 
             opacity: 0;
 
@@ -779,7 +779,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             background: #f7f4ee;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 1rem;
             font-weight: 700;
@@ -968,7 +968,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             height: 7px;
             flex-shrink: 0;
             border-radius: 50%;
-            background: #b38f51;
+            background: #ab8139;
         }
 
         .cs-process-heading h2 {
@@ -1054,7 +1054,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             align-items: center;
             justify-content: center;
 
-            border: 1px solid #b38f51;
+            border: 1px solid #ab8139;
             border-radius: 50%;
 
             background: #ffffff;
@@ -1104,7 +1104,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 0 4px 4px 0;
 
-            background: #b38f51;
+            background: #ab8139;
 
             opacity: 0;
 
@@ -1127,7 +1127,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
         .cs-process-step {
             display: inline-block;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1.2rem;
             font-weight: 700;
             letter-spacing: .14em;
@@ -1147,7 +1147,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             border: 1px solid #e9e0d1;
             border-radius: 50%;
 
-            color: #b38f51;
+            color: #ab8139;
             background: #faf8f4;
         }
 
@@ -1201,9 +1201,9 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             }
 
             .cs-process-card:hover .cs-process-arrow {
-                background: #b38f51;
+                background: #ab8139;
                 color: #ffffff;
-                border-color: #b38f51;
+                border-color: #ab8139;
             }
 
         }
@@ -1460,7 +1460,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             width: 3px;
 
-            background: #b38f51;
+            background: #ab8139;
 
             border-radius: 0 4px 4px 0;
         }
@@ -1481,7 +1481,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             background: #f5eee2;
             border: 1px solid #eadfcf;
             border-radius: 10px;
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .testimonial-quote-icon span {
@@ -1557,7 +1557,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 4px;
             height: 4px;
             flex: 0 0 auto;
-            background: #b38f51;
+            background: #ab8139;
             border-radius: 50%;
         }
 
@@ -1713,7 +1713,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .faq-item.open .faq-q .plus {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
             transform: rotate(45deg);
         }
@@ -1733,7 +1733,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
         /* CTA */
         .careers {
-            background: linear-gradient(135deg, #070d24, #152a58);
+            background: linear-gradient(135deg, var(--light-blue), #152a58);
             border-radius: 26px;
             padding: 52px 48px;
             display: flex;
@@ -2121,7 +2121,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
     <section class="container" style="padding-top:0;">
         <div class="careers">
             <div class="careers-copy">
-                <span class="eyebrow" style="color:#b38f51;">Ready When You Are</span>
+                <span class="eyebrow" style="color:#ab8139;">Ready When You Are</span>
                 <h2>Let's talk about your <?php echo htmlspecialchars($system['abbr']); ?> setup</h2>
                 <p>Book a discovery call and we'll tell you honestly whether we're the right fit — no obligation, no generic pitch deck.</p>
             </div>

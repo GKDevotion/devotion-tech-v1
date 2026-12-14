@@ -38,7 +38,7 @@
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -54,7 +54,7 @@
     }
 
     .btn-outline-dark:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
@@ -219,7 +219,7 @@
         width: 7px;
         height: 7px;
         border-radius: 50%;
-        background: #b38f51;
+        background: #ab8139;
     }
 
     .article-content ol.steps {
@@ -253,7 +253,7 @@
         height: 26px;
         border-radius: 50%;
         background: #070d24;
-        color: #b38f51;
+        color: #fff;
         font-weight: 700;
         font-size: .82rem;
         display: flex;
@@ -386,7 +386,7 @@
 
     .feedback-btn:hover,
     .feedback-btn.selected {
-        border-color: #b38f51;
+        border-color: #ab8139;
         background: #f2e8d3;
         color: #8f7040;
     }
@@ -449,7 +449,7 @@
 
     .toc-list a.active {
         color: #8f7040;
-        border-left-color: #b38f51;
+        border-left-color: #ab8139;
         background: #fdf9f2;
         font-weight: 600;
     }
@@ -457,7 +457,7 @@
     .contact-box {
         border-radius: 16px;
         padding: 24px 22px;
-        background: #070d24;
+        background: var(--light-blue);
         color: #fff;
     }
 
@@ -500,7 +500,7 @@
     .related-card:hover {
         transform: translateY(-4px);
         box-shadow: 0 18px 40px -20px rgba(10, 19, 48, .25);
-        border-color: #b38f51;
+        border-color: #ab8139;
     }
 
     .related-card span.tag {

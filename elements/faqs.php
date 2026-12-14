@@ -44,7 +44,7 @@
     }
     .avatar-stack-faq img:first-child { margin-left: 0; }
     .avatar-count-faq {
-      background: #aa8038;
+      background: #ab8139;
       color: white;
       font-size: 11px;
       font-weight: 700;
@@ -68,7 +68,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #aa8038;
+      background: #ab8139;
       color: white;
       font-size: 14px;
       font-weight: 600;
@@ -105,7 +105,7 @@
       border-radius: 0 !important;
     }
     .faq-accordion .accordion-button:not(.collapsed) {
-      color: #aa8038;
+      color: #ab8139;
       background: transparent;
     }
     .faq-accordion .accordion-button::after {
@@ -121,7 +121,7 @@
     }
     .faq-accordion .accordion-button:not(.collapsed)::after {
       content: '×';
-      color: #aa8038;
+      color: #ab8139;
       transform: rotate(0deg);
     }
 

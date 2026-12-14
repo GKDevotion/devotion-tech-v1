@@ -28,7 +28,7 @@
 
 <style>
     :root {
-        --gold: #b38f51; --gold-dark: #8f7040; --navy: #070d24; --navy-soft: #152a58;
+        --gold: #ab8139; --gold-dark: #8f7040; --navy: #070d24; --navy-soft: #152a58;
         --border: #e8e3d6; --muted: #6c7280; --cream: #f7f4ee;
     } 
     a { text-decoration: none; color: inherit; }
@@ -45,7 +45,7 @@
     .btn-outline-light { border: 1.5px solid rgba(255,255,255,.4); color: #fff; }
     .btn-outline-light:hover { background: #fff; color: var(--navy); }
     .btn-outline-dark { border: 1.5px solid var(--border); color: var(--navy); }
-    .btn-outline-dark:hover { border-color: var(--gold); color: var(--gold-dark); }
+    .btn-outline-dark:hover { border-color: var(--gold); color: #fff; }
 
     /* HERO */
     .cs-hero {
@@ -71,15 +71,15 @@
     .cp-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; position: relative; z-index: 1; }
     .cp-icon {
         width: 62px; height: 62px; border-radius: 16px; background: var(--cream);
-        border: 1px solid var(--border); color: var(--gold-dark);
+        border: 1px solid #ab8139; color: #ab8139;
         display: flex; align-items: center; justify-content: center; flex: none;
     }
     .cp-icon svg { width: 28px; height: 28px; }
     .cp-stat { text-align: right; }
-    .cp-stat strong { display: block; font-size: 1.6rem; font-weight: 800; color: var(--gold-dark); line-height: 1.1; }
+    .cp-stat strong { display: block; font-size: 1.6rem; font-weight: 800; color: #ab8139; line-height: 1.1; }
     .cp-stat span { font-size: .72rem; color: var(--muted); }
 
-    .cp-abbr { font-size: .78rem; font-weight: 700; color: var(--gold-dark); text-transform: uppercase; letter-spacing: .07em; position: relative; z-index: 1; }
+    .cp-abbr { font-size: .78rem; font-weight: 700; color: #ab8139; text-transform: uppercase; letter-spacing: .07em; position: relative; z-index: 1; }
     .channel-panel h3 { font-size: 1.35rem; font-weight: 700; color: var(--navy); line-height: 1.35; position: relative; z-index: 1; }
     .channel-panel > p.cp-overview { color: var(--muted); font-size: .95rem; line-height: 1.7; position: relative; z-index: 1; }
 
@@ -98,17 +98,18 @@
     .connect-inner { display: flex; align-items: center; justify-content: center; gap: 26px; flex-wrap: wrap; text-align: center; }
     .connect-node { display: flex; flex-direction: column; align-items: center; gap: 10px; }
     .connect-node .cn-circle {
-        width: 64px; height: 64px; border-radius: 50%; background: #fff; border: 2px solid var(--gold);
-        color: var(--gold-dark); display: flex; align-items: center; justify-content: center;
+        width: 64px; height: 64px; border-radius: 50%; background: #fff; border: 2px solid #ab8139;
+        color: #ab8139; display: flex; align-items: center; justify-content: center;
     }
     .connect-node .cn-circle svg { width: 26px; height: 26px; }
     .connect-node span { font-size: .84rem; font-weight: 700; color: var(--navy); }
-    .connect-arrow { color: var(--gold); font-size: 1.6rem; }
+    .connect-arrow { color: #ab8139; font-size: 1.6rem; }
     .connect-copy { max-width: 640px; margin: 30px auto 0; text-align: center; color: var(--muted); font-size: .96rem; line-height: 1.7; }
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, var(--navy), var(--navy-soft)); border-radius: 26px;
+        background: linear-gradient(135deg, var(--light-blue), var(--navy-soft)); border-radius: 26px;
+        margin-top: 30px;
         padding: 52px 48px; display: flex; align-items: center; justify-content: space-between;
         gap: 32px; flex-wrap: wrap; position: relative; overflow: hidden;
     }
@@ -197,7 +198,7 @@
 <section class="container" style="padding-top:0;">
     <div class="careers">
         <div class="careers-copy">
-            <span class="eyebrow" style="color:var(--gold);">Not Sure Where To Start?</span>
+            <span class="eyebrow" style="color:#fff;">Not Sure Where To Start?</span>
             <h2>Tell us where support requests are slipping through</h2>
             <p>Book a discovery call and we'll tell you honestly whether you need one channel or both.</p>
         </div>

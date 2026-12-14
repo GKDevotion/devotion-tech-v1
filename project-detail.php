@@ -77,7 +77,7 @@
         padding: 13px 26px; border-radius: 10px; font-size: .92rem;
         font-weight: 600; transition: all .2s ease; white-space: nowrap;
     }
-    .btn-gold { background: #b38f51; color: #fff; }
+    .btn-gold { background: #ab8139; color: #fff; }
     .btn-gold:hover { background: #8f7040; }
     .btn-outline-light { border: 1.5px solid rgba(255,255,255,.4); color: #fff; }
     .btn-outline-light:hover { background: #fff; color: #070d24; }
@@ -99,7 +99,7 @@
     .proj-hero-meta { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; flex-wrap: wrap; }
     .proj-hero-icon {
         width: 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,.08);
-        border: 1px solid rgba(255,255,255,.15); color: #b38f51; display: flex; align-items: center; justify-content: center; flex: none;
+        border: 1px solid rgba(255,255,255,.15); color: #ab8139; display: flex; align-items: center; justify-content: center; flex: none;
     }
     .proj-hero-icon svg { width: 22px; height: 22px; }
     .proj-hero h1 { color: #000; font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 700; line-height: 1.25; margin: 0 0 14px; max-width: 820px; }
@@ -111,7 +111,7 @@
         background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.15);
         border-radius: 14px; padding: 18px 24px; min-width: 150px;
     }
-    .proj-stat-card strong { display: block; font-size: 1.5rem; font-weight: 800; color: #b38f51; }
+    .proj-stat-card strong { display: block; font-size: 1.5rem; font-weight: 800; color: #ab8139; }
     .proj-stat-card span { font-size: .78rem; color: #000; }
 
     /* BODY */
@@ -147,17 +147,17 @@
     .sidebar-fact span:first-child { color: #6c7280; }
     .sidebar-fact span:last-child { color: #070d24; font-weight: 600; text-align: right; }
 
-    .sidebar-cta { background: #070d24; color: #fff; }
+    .sidebar-cta { background: var(--light-blue); color: #fff; }
     .sidebar-cta h4 { font-size: .98rem; font-weight: 700; margin-bottom: 8px; }
     .sidebar-cta p { font-size: .84rem; color: rgba(255,255,255,.65); line-height: 1.6; margin-bottom: 16px !important; }
     .sidebar-cta .btn { width: 100%; }
 
     /* TESTIMONIAL */
     .testimonial-card {
-        background: #fbfaf7; border: 1px solid #e8e3d6; border-radius: 18px;
+        background: #fff; border: 1px solid #e8e3d6; border-radius: 18px;
         padding: 36px; display: flex; gap: 22px; align-items: center;
     }
-    .testimonial-card .quote-mark { font-family: Georgia, serif; font-size: 2.8rem; color: #b38f51; line-height: 1; flex: none; }
+    .testimonial-card .quote-mark { font-family: Georgia, serif; font-size: 2.8rem; color: #ab8139; line-height: 1; flex: none; }
     .testimonial-card p.quote { font-size: 1.02rem; color: #070d24; font-weight: 500; line-height: 1.65; margin-bottom: 12px !important; }
     .testimonial-card .who { font-size: .84rem; color: #6c7280; }
     .testimonial-card .who strong { color: #070d24; }
@@ -166,22 +166,22 @@
     .related-strip { background: #f7f4ee; }
     .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .related-card { background: #fff; border: 1px solid #e8e3d6; border-radius: 14px; padding: 22px; transition: all .25s ease; }
-    .related-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -20px rgba(10,19,48,.25); border-color: #b38f51; }
-    .related-card .r-icon { width: 40px; height: 40px; border-radius: 10px; background: #f2e8d3; color: #8f7040; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .related-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -20px rgba(10,19,48,.25); border-color: #ab8139; }
+    .related-card .r-icon { width: 40px; height: 40px; border-radius: 10px; background: #f2e8d3; color: #ab8139; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
     .related-card .r-icon svg { width: 19px; height: 19px; }
     .related-card h4 { font-size: .95rem; font-weight: 700; color: #070d24; margin-bottom: 6px; }
     .related-card span { font-size: .82rem; color: #6c7280; }
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58); border-radius: 26px;
+        background: linear-gradient(135deg, var(--light-blue), #152a58); margin-top: 30px; border-radius: 26px;
         padding: 52px 48px; display: flex; align-items: center; justify-content: space-between;
         gap: 32px; flex-wrap: wrap; position: relative; overflow: hidden;
     }
     .careers::after { content: ""; position: absolute; right: -60px; top: -60px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(179,143,81,.35), transparent 70%); }
     .careers-copy { position: relative; z-index: 2; max-width: 560px; }
     .careers-copy h2 { color: #fff; font-size: clamp(1.4rem, 2.2vw, 1.85rem); margin: 12px 0 10px; font-weight: 700; }
-    .careers-copy p { color: rgba(255,255,255,.7); font-size: .96rem; }
+    .careers-copy p { color: rgba(255,255,255,.7); font-size: 1rem; }
     .careers-actions { position: relative; z-index: 2; display: flex; gap: 14px; flex-wrap: wrap; }
 
     @media (max-width: 980px) {
@@ -317,7 +317,7 @@
 <section class="container" style="padding-top:0;">
     <div class="careers">
         <div class="careers-copy">
-            <span class="eyebrow" style="color:#b38f51;">Ready When You Are</span>
+            <span class="eyebrow" style="color:#fff;">Ready When You Are</span>
             <h2>Let's build something worth writing a case study about</h2>
             <p>Book a discovery call and we'll tell you honestly whether we're the right fit — no obligation, no generic pitch deck.</p>
         </div>

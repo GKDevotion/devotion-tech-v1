@@ -89,7 +89,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .btn-gold {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
         }
 
@@ -173,7 +173,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             left: 0;
             width: 100%;
             height: 3px;
-            background: #B38F51;
+            background: #ab8139;
         }
 
         .sys-hero .container {
@@ -219,7 +219,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
                     rgba(255, 255, 255, 0.09),
                     rgba(255, 255, 255, 0.025));
 
-            color: #B38F51;
+            color: #ab8139;
 
             box-shadow:
                 0 10px 30px rgba(0, 0, 0, 0.18);
@@ -240,7 +240,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 7px;
 
-            color: #B38F51;
+            color: #ab8139;
 
             font-size: 1.2rem;
             font-weight: 700;
@@ -282,7 +282,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .sys-hero-stat strong {
             display: block;
 
-            color: #B38F51;
+            color: #ab8139;
 
             font-size: clamp(32px, 3vw, 42px);
             font-weight: 700;
@@ -374,7 +374,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 50%;
 
-            background: #b38f51;
+            background: #ab8139;
 
             box-shadow: 0 0 0 4px rgba(179, 143, 81, 0.10);
         }
@@ -392,7 +392,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .heading-accent {
-            color: #b38f51;
+            color: #ab8139;
         }
 
 
@@ -505,7 +505,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             align-items: center;
             justify-content: center;
 
-            color: #b38f51;
+            color: #ab8139;
 
             opacity: 0;
 
@@ -564,7 +564,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .integration-chip i {
-            color: #b38f51;
+            color: #ab8139;
             font-size: 13px;
         }
 
@@ -617,7 +617,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 5px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 10px;
             font-weight: 700;
@@ -687,7 +687,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             background: #f7f4ee;
 
             box-shadow:
-                inset 3px 0 0 #b38f51;
+                inset 3px 0 0 #ab8139;
         }
 
         .system-link-content {
@@ -720,7 +720,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .sidebar-nav a>i {
             flex-shrink: 0;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 13px;
 
@@ -752,13 +752,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             color: #ffffff;
 
-            background:
-                radial-gradient(circle at 100% 0%,
-                    rgba(179, 143, 81, 0.24),
-                    transparent 38%),
-                linear-gradient(145deg,
-                    #050505 0%,
-                    #101010 100%);
+            background:var(--light-blue);
 
             border-color: #171717;
         }
@@ -773,10 +767,10 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 19px;
 
-            border: 1px solid rgba(179, 143, 81, 0.35);
+            border: 1px solid #fff;
             border-radius: 10px;
 
-            color: #b38f51;
+            color: #fff;
 
             background: rgba(179, 143, 81, 0.08);
         }
@@ -790,7 +784,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 8px;
 
-            color: #b38f51;
+            color: #fff;
 
             font-size: 10px;
             font-weight: 700;
@@ -832,7 +826,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             color: #ffffff;
 
-            background: #b38f51;
+            background: #ab8139;
 
             text-decoration: none;
 
@@ -1070,7 +1064,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 9px;
             height: 9px;
             border-radius: 50%;
-            background: #b38f51;
+            background: #ab8139;
 
             box-shadow: 0 0 0 4px rgba(179, 143, 81, 0.10);
         }
@@ -1085,7 +1079,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .benefit-section .section-head h2 span {
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .heading-line {
@@ -1095,7 +1089,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             margin-top: 27px;
 
             border-radius: 20px;
-            background: #b38f51;
+            background: #ab8139;
         }
 
         /* =========================================
@@ -1149,7 +1143,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 5px;
 
             background: linear-gradient(180deg,
-                    #b38f51,
+                    #ab8139,
                     rgba(179, 143, 81, 0.35));
 
             border-radius: 20px 0 0 20px;
@@ -1191,7 +1185,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             background: rgba(179, 143, 81, 0.10);
 
-            color: #b38f51;
+            color: #ab8139;
 
             flex-shrink: 0;
         }
@@ -1221,9 +1215,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 11px;
 
-            background: linear-gradient(145deg,
-                    #b38f51,
-                    #967438);
+            background: #ab8139;
 
             color: #fff;
 
@@ -1494,7 +1486,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 9px;
             height: 9px;
             border-radius: 50%;
-            background: #b38f51;
+            background: #ab8139;
             box-shadow:
                 0 0 0 4px rgba(179, 143, 81, 0.10);
         }
@@ -1509,7 +1501,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .process-head h2 span {
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .process-head p {
@@ -1594,9 +1586,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 50%;
 
-            background: linear-gradient(145deg,
-                    #b38f51,
-                    #967438);
+            background: #ab8139;
 
             color: #fff;
 
@@ -1653,7 +1643,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             border-radius: 18px 0 0 18px;
 
             background: linear-gradient(180deg,
-                    #b38f51,
+                    #ab8139,
                     rgba(179, 143, 81, 0.25));
         }
 
@@ -1680,7 +1670,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .process-step-label {
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 11px;
             font-weight: 750;
@@ -1960,7 +1950,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 5px;
 
             background: linear-gradient(180deg,
-                    #b38f51,
+                    #ab8139,
                     rgba(179, 143, 81, 0.25));
         }
 
@@ -1984,7 +1974,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             background: rgba(179, 143, 81, 0.11);
 
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .testimonial-quote-icon svg {
@@ -2011,7 +2001,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .testimonial-label {
             margin-bottom: 13px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 11px;
             font-weight: 750;
@@ -2049,7 +2039,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 10px;
 
-            background: #b38f51;
+            background: #ab8139;
         }
 
         .testimonial-author strong {
@@ -2286,7 +2276,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .faq-item.open .faq-q .plus {
-            background: #b38f51;
+            background: #ab8139;
             color: #fff;
             transform: rotate(45deg);
         }
@@ -2352,7 +2342,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 9px;
             height: 9px;
             border-radius: 50%;
-            background: #b38f51;
+            background: #ab8139;
             box-shadow:
                 0 0 0 4px rgba(179, 143, 81, 0.10);
         }
@@ -2367,7 +2357,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .related-head h2 span {
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .related-head p {
@@ -2442,7 +2432,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             background:
                 linear-gradient(180deg,
-                    #b38f51,
+                    #ab8139,
                     rgba(179, 143, 81, 0.20));
 
             transform: scaleY(0.25);
@@ -2493,7 +2483,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             background:
                 rgba(179, 143, 81, 0.11);
 
-            color: #b38f51;
+            color: #ab8139;
 
             transition:
                 transform 0.35s ease,
@@ -2546,7 +2536,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .related-label {
             display: block;
             margin-bottom: 9px;
-            color: #b38f51;
+            color: #ab8139;
             font-size: 1rem;
             line-height: 1;
             font-weight: 600;
@@ -2602,7 +2592,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .related-card:hover .related-arrow {
-            color: #b38f51;
+            color: #ab8139;
         }
 
         .related-card:hover .related-arrow svg {
@@ -2749,14 +2739,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 26px;
 
-            background:
-                radial-gradient(circle at 90% 20%,
-                    rgba(179, 143, 81, 0.16),
-                    transparent 28%),
-                linear-gradient(120deg,
-                    #030812 0%,
-                    #081126 48%,
-                    #152752 100%);
+            background: var(--light-blue);
 
             border: 1px solid rgba(255, 255, 255, 0.08);
 
@@ -2805,7 +2788,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             margin-bottom: 13px;
 
-            color: #b38f51;
+            color: #ab8139;
 
             font-size: 14px;
             font-weight: 600;
@@ -2816,7 +2799,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
             width: 7px;
             height: 7px;
 
-            background: #b38f51;
+            background: #ab8139;
             border-radius: 50%;
 
             box-shadow: 0 0 12px rgba(179, 143, 81, 0.7);
@@ -2840,7 +2823,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         }
 
         .cta-content h2 span {
-            color: #b38f51;
+            color: #ab8139;
         }
 
 
@@ -2919,9 +2902,9 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
         .cta-btn-primary {
             color: #ffffff;
 
-            background: #b38f51;
+            background: #ab8139;
 
-            border: 1px solid #b38f51;
+            border: 1px solid #ab8139;
 
             box-shadow:
                 0 8px 22px rgba(179, 143, 81, 0.22);
@@ -2984,7 +2967,7 @@ $otherSystems = array_values(array_filter($systems, function ($s) use ($system) 
 
             border-radius: 50%;
 
-            background: #b38f51;
+            background: #ab8139;
         }
 
 

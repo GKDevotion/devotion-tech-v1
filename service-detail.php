@@ -91,7 +91,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -176,7 +176,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         display: flex;
         align-items: center;
 
-        background-color: #08132f;
+        background-color: var(--light-blue);
         color: #ffffff;
     }
 
@@ -230,7 +230,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
 
         background: rgba(255, 255, 255, 0.07);
 
-        color: #b38f51;
+        color: #fff;
         font-size: 29px;
 
         flex-shrink: 0;
@@ -252,7 +252,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     .svc-hero .eyebrow {
         display: block;
         margin-bottom: 10px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.5rem;
         font-weight: 500;
         letter-spacing: 0.5px;
@@ -297,7 +297,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
 
         margin-bottom: 5px;
 
-        color: #b38f51;
+        color: #ab8139;
 
         font-size: 32px;
         font-weight: 700;
@@ -454,9 +454,9 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     ========================================= */
 
     :root {
-        --svc-navy: #070D24;
+        --svc-navy: #070d24;
         --svc-navy-light: #101B3D;
-        --svc-gold: #B38F51;
+        --svc-gold: #ab8139;
         --svc-gold-light: #F7F2E8;
         --svc-cream: #FCFAF6;
         --svc-border: #E8E0D4;
@@ -893,7 +893,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         position: relative;
         padding: 25px 20px 21px;
         border-color: #202A48;
-        background: black;
+        background: var(--light-blue);
         color: #FFFFFF;
     }
 
@@ -906,7 +906,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .cta-eyebrow {
-        color: #C5A66F;
+        color: #fff;
         font-size: 1rem;
         font-weight: 700;
         letter-spacing: 1.2px;
@@ -921,7 +921,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         border: 1px solid rgba(255, 255, 255, 0.16);
         border-radius: 50%;
         background: rgba(255, 255, 255, 0.07);
-        color: #D7B778;
+        color: #fff;
     }
 
     .cta-icon svg {
@@ -985,7 +985,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         width: 5px;
         height: 5px;
         border-radius: 50%;
-        background: #B38F51;
+        background: #ab8139;
     }
 
 
@@ -1209,12 +1209,12 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         width: 7px;
         height: 7px;
         border-radius: 50%;
-        background: #B38F51;
+        background: #ab8139;
     }
 
     .process-heading h2 {
         margin: 10px 0 13px;
-        color: #070D24;
+        color: #070d24;
         font-size: clamp(28px, 3.4vw, 40px);
         font-weight: 700;
         line-height: 1.25;
@@ -1320,7 +1320,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         width: 4px;
         height: 75%;
         border-radius: 16px 0 0 16px;
-        background: #B38F51;
+        background: #ab8139;
         opacity: 0;
         transition: opacity 0.25s ease;
     }
@@ -1336,7 +1336,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .process-step-label {
-        color: #B38F51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 700;
         letter-spacing: 1.4px;
@@ -1351,7 +1351,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         border: 1px solid #ECE5D9;
         border-radius: 50%;
         background: #FCFAF6;
-        color: #B38F51;
+        color: #ab8139;
         font-size: 1.5rem;
         transition: background 0.25s ease, color 0.25s ease;
     }
@@ -1438,9 +1438,9 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .process-card:hover .process-card-arrow {
-        background: #B38F51;
+        background: #ab8139;
 
-        border-color: #B38F51;
+        border-color: #ab8139;
 
         color: #FFFFFF;
     }
@@ -1686,12 +1686,12 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         width: 7px;
         height: 7px;
         border-radius: 50%;
-        background: #B38F51;
+        background: #ab8139;
     }
 
     .tools-content h2 {
         margin: 20px 0 17px;
-        color: #070D24;
+        color: #070d24;
         font-size: clamp(30px, 3.3vw, 43px);
         font-weight: 700;
         line-height: 1.2;
@@ -1710,7 +1710,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         height: 3px;
         margin: 28px 0 22px;
         border-radius: 20px;
-        background: #B38F51;
+        background: #ab8139;
     }
 
     .tools-trust {
@@ -1778,7 +1778,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         left: 0;
         width: 100%;
         height: 3px;
-        background: #B38F51;
+        background: #ab8139;
         opacity: 0;
         transition: opacity 0.25s ease;
     }
@@ -1792,7 +1792,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .technology-number {
-        color: #B38F51;
+        color: #ab8139;
         font-size: 1.2rem;
         font-weight: 700;
         letter-spacing: 1px;
@@ -1807,7 +1807,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
         border: 1px solid #ECE5D9;
         border-radius: 50%;
         background: #FCFAF6;
-        color: #B38F51;
+        color: #ab8139;
         font-size: 1.2rem;
         transition:
             background 0.25s ease,
@@ -1840,7 +1840,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     /* Gold */
 
     .technology-card:nth-child(1)::before {
-        background: #B38F51;
+        background: #ab8139;
     }
 
     .technology-card:nth-child(1) .technology-icon {
@@ -1848,7 +1848,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .technology-card:nth-child(1) .technology-icon .dotchip {
-        background: #B38F51;
+        background: #ab8139;
     }
 
 
@@ -1946,8 +1946,8 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .technology-card:hover .technology-arrow {
-        background: #B38F51;
-        border-color: #B38F51;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #FFFFFF;
     }
 
@@ -2126,7 +2126,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     width: 5px;
     height: 100%;
 
-    background: #B38F51;
+    background: #ab8139;
 }
 
 
@@ -2172,7 +2172,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
 
     background: #F5F0E7;
 
-    color: #B38F51;
+    color: #ab8139;
 }
 
 .testimonial-quote-icon svg {
@@ -2211,7 +2211,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     width: 25px;
     height: 2px;
     border-radius: 20px;
-    background: #B38F51;
+    background: #ab8139;
 }
 
 
@@ -2265,7 +2265,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     background:
         linear-gradient(
             135deg,
-            #070D24,
+            #070d24,
             #253B6B
         );
 
@@ -2479,7 +2479,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     }
 
     .faq-item.open .faq-q .plus {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
         transform: rotate(45deg);
     }
@@ -2519,7 +2519,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     .related-card:hover {
         transform: translateY(-4px);
         box-shadow: 0 18px 40px -20px rgba(10, 19, 48, .25);
-        border-color: #b38f51;
+        border-color: #ab8139;
     }
 
     .related-card .r-icon {
@@ -2553,7 +2553,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
 
     /* ---------- CTA ---------- */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58);
+        background: linear-gradient(135deg, var(--light-blue), #152a58);
         border-radius: 26px;
         padding: 52px 48px;
         display: flex;
@@ -3231,7 +3231,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
     <section class="container" style="padding-top:100;">
         <div class="careers">
             <div class="careers-copy">
-                <span class="eyebrow" style="color:#b38f51;">Ready When You Are</span>
+                <span class="eyebrow" style="color:#ab8139;">Ready When You Are</span>
                 <h2>Let's talk about your <?php echo htmlspecialchars(strtolower($service['title'])); ?> project</h2>
                 <p>Book a discovery call and we'll tell you honestly whether we're the right fit — no obligation, no generic pitch deck.</p>
             </div>

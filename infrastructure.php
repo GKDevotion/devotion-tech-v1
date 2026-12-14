@@ -4,7 +4,7 @@ include_once('elements/header.php');
 ?>
 <style>
     :root {
-        --primary: #aa8038;
+        --primary: #ab8139;
         --primary-dark: #8a672c;
         --primary-light: #c9a25f;
         --ink: #1a1d29;
@@ -157,7 +157,7 @@ include_once('elements/header.php');
 
     /* STATS BAND */
     .stats-band {
-        border: 1px solid #aa8038;
+        border: 1px solid #ab8139;
         border-radius: 16px;
         padding: 50px 40px;
         display: grid;

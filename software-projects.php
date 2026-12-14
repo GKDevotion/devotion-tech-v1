@@ -26,12 +26,12 @@
 
     section { padding: 90px 0; }
     .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 10px; font-size: .92rem; font-weight: 600; transition: all .2s ease; white-space: nowrap; }
-    .btn-gold { background: #b38f51; color: #fff; }
-    .btn-gold:hover { background: #b38f51; }
+    .btn-gold { background: #ab8139; color: #fff; }
+    .btn-gold:hover { background: #ab8139; }
     .btn-outline-light { border: 1.5px solid rgba(255,255,255,.4); color: #fff; }
     .btn-outline-light:hover { background: #fff; color: #070d24; }
     .btn-outline-dark { border: 1.5px solid #e8e3d6; color: #070d24; }
-    .btn-outline-dark:hover { border-color: #b38f51; color: #fff; }
+    .btn-outline-dark:hover { border-color: #ab8139; color: #fff; }
 
     /* HERO */
     .sw-hero {
@@ -55,11 +55,11 @@
         background: #fff; border: 1px solid #e8e3d6; border-radius: 20px; padding: 34px;
         transition: border-color .25s ease, box-shadow .25s ease;
     }
-    .ledger-row:hover { border-color: #b38f51; box-shadow: 0 24px 55px -30px rgba(10,19,48,.25); }
+    .ledger-row:hover { border-color: #ab8139; box-shadow: 0 24px 55px -30px rgba(10,19,48,.25); }
 
     .ledger-id { border-right: 1px solid #e8e3d6; padding-right: 24px; }
     .ledger-id .lid-num { font-size: 2.2rem; font-weight: 800; color: #e8e3d6; line-height: 1; display: block; margin-bottom: 8px; }
-    .ledger-id .lid-client { font-size: 1rem; font-weight: 700; color: #b38f51; text-transform: uppercase; letter-spacing: .04em; display: block; margin-bottom: 4px; }
+    .ledger-id .lid-client { font-size: 1rem; font-weight: 700; color: #ab8139; text-transform: uppercase; letter-spacing: .04em; display: block; margin-bottom: 4px; }
     .ledger-id .lid-meta { font-size: .78rem; color: #6c7280; }
 
     .ledger-body h3 { font-size: 1.25rem; font-weight: 700; color: #070d24; margin-bottom: 10px; }
@@ -71,12 +71,12 @@
     .ledger-body .lb-tags span { background: #f7f4ee; border: 1px solid #e8e3d6; border-radius: 999px; padding: 4px 12px; font-size: .74rem; font-weight: 500; color: #070d24; }
 
     .ledger-result { border-left: 1px solid #e8e3d6; padding-left: 24px; display: flex; flex-direction: column; gap: 14px; }
-    .ledger-result .item strong { display: block; font-size: 1.3rem; font-weight: 800; color: #b38f51; }
+    .ledger-result .item strong { display: block; font-size: 1.3rem; font-weight: 800; color: #ab8139; }
     .ledger-result .item span { font-size: .74rem; color: #6c7280; }
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58); border-radius: 26px;
+        background: linear-gradient(135deg, var(--light-blue), #152a58); border-radius: 26px;
         padding: 52px 48px; display: flex; align-items: center; justify-content: space-between;
         gap: 32px; flex-wrap: wrap; position: relative; overflow: hidden; margin-top: 30px;
     }
@@ -96,7 +96,7 @@
 <!-- HERO -->
 <section class="sw-hero">
     <div class="container">
-        <span class="eyebrow" style="color:#b38f51;">Software Projects</span>
+        <span class="eyebrow" style="color:#ab8139;">Software Projects</span>
         <h1>Custom systems that replaced spreadsheets, not just added to them</h1>
         <p>Every entry below started as a real operational bottleneck — a broken inventory count, a claims queue with no priority. Here's the system we built to fix it, and what changed once it shipped.</p>
     </div>
@@ -139,7 +139,7 @@
         <!-- CTA -->
         <div class="careers">
             <div class="careers-copy">
-                <span class="eyebrow" style="color:#b38f51;">Running On Spreadsheets?</span>
+                <span class="eyebrow" style="color:#ab8139;">Running On Spreadsheets?</span>
                 <h2>Tell us what's held together with duct tape — we'll tell you what to build instead</h2>
                 <p>Book a discovery call and we'll give you an honest read on what's actually worth replacing first.</p>
             </div>

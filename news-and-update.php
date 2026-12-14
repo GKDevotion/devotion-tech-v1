@@ -25,7 +25,7 @@ include_once('elements/header.php');
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -52,7 +52,7 @@ include_once('elements/header.php');
     }
 
     .btn-outline-dark:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
@@ -123,7 +123,7 @@ include_once('elements/header.php');
         position: absolute;
         top: 18px;
         left: 18px;
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
         font-size: .74rem;
         font-weight: 700;
@@ -177,7 +177,7 @@ include_once('elements/header.php');
         gap: 8px;
         font-weight: 600;
         font-size: .92rem;
-        color: #8f7040;
+        color: #ab8139;
     }
 
     .read-link svg {
@@ -211,13 +211,13 @@ include_once('elements/header.php');
     }
 
     .tab-btn:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
     .tab-btn.active {
-        background: #b38f51;
-        border-color: #b38f51;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -239,7 +239,7 @@ include_once('elements/header.php');
     .news-card:hover {
         transform: translateY(-5px);
         box-shadow: 0 20px 45px -20px rgba(10, 19, 48, .25);
-        border-color: #b38f51;
+        border-color: #ab8139;
     }
 
     .news-card[hidden] {
@@ -329,8 +329,8 @@ include_once('elements/header.php');
 
     .page-btn.active,
     .page-btn:hover {
-        background: #b38f51;
-        border-color: #b38f51;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -341,7 +341,7 @@ include_once('elements/header.php');
 
     /* ---------- NEWSLETTER ---------- */
     .newsletter {
-        background: linear-gradient(135deg, #070d24, #152a58);
+        background: linear-gradient(135deg, var(--light-blue), #152a58);
         border-radius: 26px;
         padding: 56px 48px;
         display: flex;
@@ -410,7 +410,7 @@ include_once('elements/header.php');
 
     .newsletter-form input:focus {
         outline: none;
-        border-color: #b38f51;
+        border-color: #ab8139;
     }
 
     /* ---------- RESPONSIVE ---------- */
@@ -645,7 +645,7 @@ include_once('elements/header.php');
 <section class="container" style="padding-top:0;">
     <div class="newsletter">
         <div class="newsletter-copy">
-            <span class="eyebrow" style="color:#b38f51;">Stay In The Loop</span>
+            <span class="eyebrow" style="color:#fff;">Stay In The Loop</span>
             <h2>Get updates delivered to your inbox</h2>
             <p>One email a month — product releases, company news and the occasional deep dive. No spam.</p>
         </div>

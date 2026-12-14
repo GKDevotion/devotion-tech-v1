@@ -79,7 +79,7 @@ function tech_icon($icons, $key)
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -104,7 +104,7 @@ function tech_icon($icons, $key)
     }
 
     .btn-outline-dark:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
@@ -193,7 +193,7 @@ function tech_icon($icons, $key)
         align-items: center;
         gap: 10px;
         margin-bottom: 22px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.2rem;
         font-weight: 600;
         letter-spacing: 1.5px;
@@ -207,7 +207,7 @@ function tech_icon($icons, $key)
         height: 7px;
         flex-shrink: 0;
         border-radius: 50%;
-        background: #B38F51;
+        background: #ab8139;
         box-shadow: 0 0 0 5px rgba(179, 143, 81, 0.10);
 
     }
@@ -229,7 +229,7 @@ function tech_icon($icons, $key)
     /* Gold Highlight */
     .tech-hero-content h1 span {
         display: block;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     /* =========================================
@@ -273,7 +273,7 @@ function tech_icon($icons, $key)
     /* Stat Number */
     .tech-stat strong {
         display: block;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 32px;
         line-height: 1.2;
         font-weight: 700;
@@ -282,7 +282,7 @@ function tech_icon($icons, $key)
 
     /* Plus / Percentage */
     .tech-stat strong span {
-        color: #B38F51;
+        color: #ab8139;
     }
 
     /* Stat Label */
@@ -467,7 +467,7 @@ function tech_icon($icons, $key)
     }
 
     .rail-item.active {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #ffffff;
     }
 
@@ -485,7 +485,7 @@ function tech_icon($icons, $key)
     }
 
     .rail-item.active .rail-icon {
-        background: #b38f51;
+        background: #ab8139;
         color: #ffffff;
     }
 
@@ -541,7 +541,7 @@ function tech_icon($icons, $key)
 
     .panel-top .eyebrow {
         display: block;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 700;
         letter-spacing: 0.07em;
@@ -578,7 +578,7 @@ function tech_icon($icons, $key)
 
     .panel-stat strong {
         display: block;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 28px;
         font-weight: 800;
         line-height: 1.2;
@@ -606,7 +606,7 @@ function tech_icon($icons, $key)
     .pb-label {
         display: block;
         margin-bottom: 22px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 600;
         letter-spacing: 0.09em;
@@ -639,7 +639,7 @@ function tech_icon($icons, $key)
     }
 
     .stack-bar-top .level {
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 600;
     }
@@ -656,7 +656,7 @@ function tech_icon($icons, $key)
         width: 0;
         height: 100%;
         border-radius: inherit;
-        background: #b38f51;
+        background: #ab8139;
         transition: width 0.8s ease;
     }
 
@@ -691,11 +691,11 @@ function tech_icon($icons, $key)
         height: 5px;
         flex: 0 0 5px;
         border-radius: 50%;
-        background: #b38f51;
+        background: #ab8139;
     }
 
     .panel-chips span:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         background: #faf8f3;
     }
 
@@ -856,7 +856,7 @@ function tech_icon($icons, $key)
 
     .process-heading h2 {
         margin-bottom: 16px;
-        color: #070D24;
+        color: #070d24;
         font-size: clamp(28px, 3vw, 42px);
         font-weight: 700;
         line-height: 1.18;
@@ -924,20 +924,20 @@ function tech_icon($icons, $key)
         right: 25px;
         height: 3px;
         border-radius: 0 0 8px 8px;
-        background: #B38F51;
+        background: #ab8139;
     }
 
     /* Individual accent colors */
     .step-item:nth-child(2)::before {
-        background: #B38F51;
+        background: #ab8139;
     }
 
     .step-item:nth-child(3)::before {
-        background: #B38F51;
+        background: #ab8139;
     }
 
     .step-item:nth-child(4)::before {
-        background: #B38F51;
+        background: #ab8139;
     }
 
     /* Hover effect */
@@ -967,7 +967,7 @@ function tech_icon($icons, $key)
         height: 53px;
         border-radius: 15px;
         background: #F5EDDF;
-        color: #B38F51;
+        color: #ab8139;
         font-size: 19px;
         font-weight: 700;
         letter-spacing: -0.5px;
@@ -975,17 +975,17 @@ function tech_icon($icons, $key)
 
     .step-item:nth-child(2) .num {
         background: #F5EDDF;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-item:nth-child(3) .num {
         background: #F5EDDF;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-item:nth-child(4) .num {
         background: #F5EDDF;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     /* Small icon */
@@ -997,21 +997,21 @@ function tech_icon($icons, $key)
         height: 35px;
         border-radius: 50%;
         border: 1px solid #E8DFD1;
-        color: #B38F51;
+        color: #ab8139;
         font-size: 18px;
         font-weight: 600;
     }
 
     .step-item:nth-child(2) .step-icon {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-item:nth-child(3) .step-icon {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-item:nth-child(4) .step-icon {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     /* =========================================
@@ -1021,7 +1021,7 @@ function tech_icon($icons, $key)
     .step-label {
         display: inline-block;
         margin-bottom: 11px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 700;
         letter-spacing: 1.3px;
@@ -1029,20 +1029,20 @@ function tech_icon($icons, $key)
     }
 
     .step-item:nth-child(2) .step-label {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-item:nth-child(3) .step-label {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-item:nth-child(4) .step-label {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .step-content h4 {
         margin: 0 0 13px;
-        color: #070D24;
+        color: #070d24;
         font-size: 18px;
         font-weight: 700;
         line-height: 1.35;
@@ -1151,18 +1151,7 @@ function tech_icon($icons, $key)
     overflow: hidden;
     padding: 68px 68px;
     border-radius: 27px;
-    background:
-        radial-gradient(
-            circle at 92% 0%,
-            rgba(179, 143, 81, 0.22),
-            transparent 32%
-        ),
-        linear-gradient(
-            115deg,
-            #070D24 0%,
-            #101D43 58%,
-            #182B59 100%
-        );
+    background: var(--light-blue);
     box-shadow: 0 20px 60px rgba(7, 13, 36, 0.12);
 }
 
@@ -1245,7 +1234,7 @@ function tech_icon($icons, $key)
     align-items: center;
     gap: 10px;
     margin-bottom: 21px;
-    color: #b38f51;
+    color: #fff;
     font-size: 1.2rem;
     font-weight: 600;
     letter-spacing: 0.2px;
@@ -1255,7 +1244,7 @@ function tech_icon($icons, $key)
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #B38F51;
+    background: #fff;
     box-shadow: 0 0 0 5px rgba(179, 143, 81, 0.12);
 }
 
@@ -1310,9 +1299,9 @@ function tech_icon($icons, $key)
     justify-content: center;
     width: 19px;
     height: 19px;
-    border: 1px solid rgba(179, 143, 81, 0.5);
+    border: 1px solid  #fff;
     border-radius: 50%;
-    color: #D0AD6B;
+    color: #fff;
     font-size: 11px;
     font-weight: 700;
 }
@@ -1351,7 +1340,7 @@ function tech_icon($icons, $key)
 
 /* Primary */
 .cta-btn-primary {
-    background: #B38F51;
+    background: #ab8139;
     color: #FFFFFF;
     box-shadow: 0 7px 22px rgba(179, 143, 81, 0.16);
 }

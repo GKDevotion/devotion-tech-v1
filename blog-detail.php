@@ -39,7 +39,7 @@
     }
 
     .breadcrumb a:hover {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .breadcrumb .sep {
@@ -48,13 +48,13 @@
     }
 
     .breadcrumb .current {
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 600;
     }
 
     .post-cat {
         display: inline-block;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         font-size: 0.8rem;
         font-weight: 800;
@@ -89,7 +89,7 @@
         width: 40px;
         height: 40px;
         border-radius: 50%;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         display: flex;
         align-items: center;
@@ -109,7 +109,7 @@
     }
 
     .meta-sep {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 2rem;
     }
 
@@ -179,7 +179,7 @@
     }
 
     .article-body blockquote {
-        border-left: 4px solid #aa8038;
+        border-left: 4px solid #ab8139;
         background: #f6f6f8;
         padding: 22px 26px;
         border-radius: 0 10px 10px 0;
@@ -195,7 +195,7 @@
         margin-top: 10px;
         font-size: 1rem;
         font-weight: 600;
-        color: #aa8038;
+        color: #ab8139;
         font-style: normal;
     }
 
@@ -261,8 +261,8 @@
     }
 
     .tag:hover {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -294,9 +294,9 @@
     }
 
     .share-icon:hover {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
-        border-color: #aa8038;
+        border-color: #ab8139;
     }
 
     /* AUTHOR BOX */
@@ -325,7 +325,7 @@
 
     .author-box .role {
         font-size: 13px;
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 700;
         margin-bottom: 10px;
     }
@@ -352,12 +352,12 @@
     }
 
     .post-nav a:hover {
-        border-color: #aa8038;
+        border-color: #ab8139;
     }
 
     .post-nav .direction {
         font-size: 12px;
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
         margin-bottom: 8px;
         letter-spacing: 0.4px;
@@ -417,7 +417,7 @@
     .comment-reply {
         font-size: 12.5px;
         font-weight: 700;
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .comment-form {
@@ -454,7 +454,7 @@
     }
 
     .comment-form button {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         border: none;
         padding: 13px 28px;
@@ -503,7 +503,7 @@
     }
 
     .cat-list li a:hover {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .cat-list li a span {
@@ -557,16 +557,16 @@
     }
 
     .toc-list a:hover {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .toc-list .num {
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
     }
 
     .cta-block {
-        background: #1a1d29;
+        background: var(--light-blue);
         color: #fff;
         border-radius: 12px;
         padding: 30px 26px;
@@ -586,7 +586,7 @@
     }
 
     .cta-block button {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         border: none;
         padding: 12px 26px;
@@ -617,7 +617,7 @@
     .related .section-label span {
         font-size: 1rem;
         font-weight: 800;
-        color: #aa8038;
+        color: #ab8139;
         letter-spacing: 0.5px;
         text-transform: uppercase;
     }
@@ -658,7 +658,7 @@
     .rcard-cat {
         font-size: 0.8rem;
         font-weight: 800;
-        color: #aa8038;
+        color: #ab8139;
         text-transform: uppercase;
         margin-bottom: 8px;
     }

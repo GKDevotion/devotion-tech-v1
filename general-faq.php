@@ -64,7 +64,7 @@
         gap: 8px;
         background: #fff;
         border: 1px solid #e8e8ee;
-        color: #aa8038;
+        color: #ab8139;
         font-size: 13px;
         font-weight: 700;
         padding: 8px 18px;
@@ -106,7 +106,7 @@
     }
 
     .faq-search input:focus {
-        border-color: #aa8038;
+        border-color: #ab8139;
     }
 
     .faq-search .icon {
@@ -142,7 +142,7 @@
     }
 
     .accordion-item.open .accordion-head h4 {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 1rem;
     }
 
@@ -161,8 +161,8 @@
     }
 
     .accordion-item.open .accordion-toggle {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
         transform: rotate(45deg);
     }
@@ -203,7 +203,7 @@
     }
 
     .check {
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
     }
 
@@ -218,7 +218,7 @@
     .section-label span {
         font-size: 1rem;
         font-weight: 800;
-        color: #aa8038;
+        color: #ab8139;
         letter-spacing: 0.5px;
         text-transform: uppercase;
     }
@@ -249,8 +249,8 @@
     }
 
     .cat-tab.active {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -291,7 +291,7 @@
 
     /* STILL HAVE QUESTIONS */
     .still-have {
-        background: #0d1330;
+        background: var(--light-blue);
         color: #fff;
         border-radius: 16px;
         padding: 50px 48px;
@@ -343,7 +343,7 @@
     }
 
     .btn-primary {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
     }
 

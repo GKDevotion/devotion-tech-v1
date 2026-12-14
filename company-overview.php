@@ -30,7 +30,7 @@
         font-weight: 700;
         letter-spacing: .14em;
         text-transform: uppercase;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .eyebrow::before {
@@ -55,7 +55,7 @@
         width: 7px;
         height: 7px;
         border-radius: 50%;
-        background: #b38f51;
+        background: #ab8139;
         display: inline-block;
     }
 
@@ -75,7 +75,7 @@
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -102,7 +102,7 @@
     }
 
     .btn-outline-dark:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
@@ -234,7 +234,7 @@
 
     /* ---------- STATS STRIP ---------- */
     .stats-strip {
-        background: #070d24;
+        background: #3b5489;
         border-radius: 24px;
     }
 
@@ -290,8 +290,9 @@
         width: 54px;
         height: 54px;
         border-radius: 14px;
-        background: #070d24;
-        color: #b38f51;
+        background: #fff;
+        color: #ab8139;
+        border: 1px solid #001032;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -352,8 +353,8 @@
         height: 56px;
         border-radius: 50%;
         background: #fff;
-        border: 2px solid #b38f51;
-        color: #b38f51;
+        border: 2px solid #ab8139;
+        color: #ab8139;
         font-weight: 800;
         font-size: 1rem;
         display: flex;
@@ -372,7 +373,7 @@
     }
 
     .timeline-body .yr {
-        color: #b38f51;
+        color: #ab8139;
         font-weight: 700;
         font-size: 1.2rem;
         letter-spacing: .03em;
@@ -443,7 +444,7 @@
 
     /* ---------- PRESENCE ---------- */
     .presence {
-        background: #070d24;
+        background: #3b5489;
         border-radius: 26px;
         padding: 56px 48px;
         position: relative;
@@ -482,6 +483,7 @@
     .presence-chips {
         position: relative;
         z-index: 2;
+        cursor: pointer;
         display: flex;
         flex-wrap: wrap;
         gap: 12px;
@@ -498,7 +500,7 @@
 
     /* ---------- CAREERS CTA ---------- */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58);
+        background: linear-gradient(135deg, #3b5489, #152a58);
         border-radius: 26px;
         padding: 56px 48px;
         display: flex;
@@ -779,7 +781,7 @@
 <section class="container" style="padding-top:100px;">
     <div class="presence">
         <div class="presence-head">
-            <span class="eyebrow" style="color:#b38f51;">Global Presence</span>
+            <span class="eyebrow" style="color:#ab8139;">Global Presence</span>
             <h2>One team, working across 12 countries</h2>
             <p>Distributed talent means we can staff the right specialists for a project, and support clients across time zones without handoff delays.</p>
         </div>
@@ -837,7 +839,7 @@
 <section class="container" style="padding-top:0;">
     <div class="careers">
         <div class="careers-copy">
-            <span class="eyebrow" style="color:#b38f51;">Behind The Work</span>
+            <span class="eyebrow" style="color:#ab8139;">Behind The Work</span>
             <h2>Meet the people building all of this</h2>
             <p>Our company overview only tells half the story — see the leaders and specialists driving it day to day.</p>
         </div>

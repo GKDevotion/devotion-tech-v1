@@ -11,7 +11,7 @@
 <style>
 
     :root {
-        --gold: #b38f51;
+        --gold: #ab8139;
         --gold-dark: #8f7040;
         --navy: #070d24;
         --navy-soft: #152a58;

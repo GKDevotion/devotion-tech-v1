@@ -42,7 +42,7 @@
               width: 45px;
               height: 45px;
               min-width: 45px;
-              background-color: #aa8038; /* Deep blue from image */
+              background-color: #ab8139; /* Deep blue from image */
               color: white;
               border-radius: 50%;
               display: flex;
@@ -56,13 +56,13 @@
               font-size: 0.85rem;
               font-weight: 700;
               letter-spacing: 0.5px;
-              color: #aa8038;
+              color: #ab8139;
               margin-bottom: 0.2rem;
               text-transform: uppercase;
           }
 
           .info-title.text-custom {
-              color: #aa8038; /* Requested custom color applied to highlight */
+              color: #ab8139; /* Requested custom color applied to highlight */
           }
 
           .info-text {
@@ -94,7 +94,7 @@
 
           .custom-input:focus {
               box-shadow: none;
-              border-color: #aa8038; /* Highlight bottom border on focus */
+              border-color: #ab8139; /* Highlight bottom border on focus */
               background-color: transparent;
           }
           
@@ -108,13 +108,13 @@
 
           .form-check-label {
               font-size: 1rem;
-              color: #aa8038;
+              color: #ab8139;
               font-weight: 500;
           }
 
           /* --- Custom Button --- */
           .btn-custom {
-              background-color: #aa8038; /* Requested custom color */
+              background-color: #ab8139; /* Requested custom color */
               color: #ffffff;
               border: none;
               border-radius: 50px;
@@ -304,7 +304,7 @@
 
           /* Custom Color Applications */
           .text-custom {
-              color: #aa8038 !important;
+              color: #ab8139 !important;
           }
 
           .icon-btn {
@@ -315,13 +315,13 @@
               height: 32px;
               border-radius: 50%;
               background-color: #f8f9fa;
-              color: #aa8038; /* Applied requested color */
+              color: #ab8139; /* Applied requested color */
               text-decoration: none;
               transition: all 0.2s ease;
           }
 
           .icon-btn:hover {
-              background-color: #aa8038;
+              background-color: #ab8139;
               color: #ffffff !important;
           }
 

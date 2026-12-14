@@ -44,7 +44,7 @@
         font-weight: 700;
         letter-spacing: .14em;
         text-transform: uppercase;
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .eyebrow::before {
@@ -68,7 +68,7 @@
     }
 
     .btn-gold {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -95,7 +95,7 @@
     }
 
     .btn-outline-dark:hover {
-        border-color: #aa8038;
+        border-color: #ab8139;
         color: #8a6529;
     }
 
@@ -127,7 +127,7 @@
     }
 
     .logo span {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     nav.links {
@@ -287,7 +287,7 @@
         position: absolute;
         bottom: -18px;
         left: -18px;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         border-radius: 14px;
         padding: 16px 20px;
@@ -404,7 +404,7 @@
     }
 
     .leader-social a:hover {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -423,7 +423,7 @@
     }
 
     .leader-body .role {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 600;
         margin: 4px 0 10px;
@@ -457,13 +457,13 @@
     }
 
     .tab-btn:hover {
-        border-color: #aa8038;
-        color: #aa8038;
+        border-color: #ab8139;
+        color: #ab8139;
     }
 
     .tab-btn.active {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -528,7 +528,7 @@
 
     .team-info .role {
         display: block;
-        color: #aa8038;
+        color: #ab8139;
         font-size: 1rem;
         font-weight: 600;
         margin: 3px 0 10px;
@@ -553,7 +553,7 @@
     }
 
     .team-social a:hover {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -621,7 +621,7 @@
 
     /* ---------- CAREERS CTA ---------- */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58);
+        background: linear-gradient(135deg, #3b5489, #152a58);
         border-radius: 26px;
         padding: 56px 48px;
         display: flex;
@@ -651,7 +651,7 @@
     }
 
     .careers-copy .eyebrow {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .careers-copy h2 {

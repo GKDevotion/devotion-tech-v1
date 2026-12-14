@@ -53,7 +53,7 @@
         gap: 8px;
         background: #fff;
         border: 1px solid #e8e8ee;
-        color: #aa8038;
+        color: #ab8139;
         font-size: 13px;
         font-weight: 700;
         padding: 8px 18px;
@@ -83,7 +83,7 @@
         justify-content: center;
         gap: 6px;
         margin: 26px 0 8px;
-        color: #aa8038;
+        color: #ab8139;
         font-size: 20px;
     }
 
@@ -98,7 +98,7 @@
 
     /* FEATURED TESTIMONIAL */
     .featured-testimonial {
-        background: #0d1330;
+        background: var(--light-blue);
         color: #fff;
         border-radius: 18px;
         padding: 56px 60px;
@@ -136,7 +136,7 @@
 
     .ft-quote-mark {
         font-size: 56px;
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
         line-height: 1;
         margin-bottom: 6px;
@@ -163,7 +163,7 @@
     }
 
     .ft-stars {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 15px;
         margin-bottom: 14px;
     }
@@ -189,8 +189,8 @@
     }
 
     .pill.active {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
@@ -215,7 +215,7 @@
     }
 
     .tcard-stars {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 14px;
         margin-bottom: 14px;
         letter-spacing: 2px;
@@ -237,8 +237,8 @@
         width: 42px;
         height: 42px;
         border-radius: 50%;
-        background: #1a1d29;
-        color: #aa8038;
+        background: #0f172a;
+        color: #fff;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -270,7 +270,7 @@
 
     /* STATS BAND */
     .stats-band {
-        background: linear-gradient(135deg, #aa8038, #8a672c);
+        background: #ab8139;
         color: #fff;
         border-radius: 16px;
         padding: 50px 40px;
@@ -337,7 +337,7 @@
         margin-bottom: auto;
         margin-top: 20px;
         font-size: 18px;
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .video-card h5 {
@@ -383,7 +383,7 @@
     }
 
     .cta-primary {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         padding: 13px 28px;
         border-radius: 8px;
@@ -405,8 +405,8 @@
     }
 
     .cta-secondary:hover {
-        border-color: #aa8038;
-        color: #aa8038;
+        border-color: #ab8139;
+        color: #ab8139;
     }
 
     @media (max-width:900px) {

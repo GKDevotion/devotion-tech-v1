@@ -77,7 +77,7 @@
     }
 
     .star {
-      color: #aa8038;
+      color: #ab8139;
       font-size: 1.4rem;
     }
 
@@ -222,7 +222,7 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #aa8038;
+      background: #ab8139;
       display: inline-block;
     }
 
@@ -245,7 +245,7 @@
       width: 10px;
       height: 10px;
       border-radius: 50%;
-      background: #aa8038;
+      background: #ab8139;
       position: relative;
       top: 8px;
       flex-shrink: 0;
@@ -311,7 +311,7 @@
     }
 
     .av-plus {
-      background: #aa8038;
+      background: #ab8139;
       color: #fff;
       display: flex;
       align-items: center;
@@ -324,7 +324,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #aa8038;
+      background: #ab8139;
       border: none;
       color: #fff;
       font-weight: 600;
@@ -337,7 +337,7 @@
     }
 
     .btn-about:hover {
-      background: #aa8038;
+      background: #ab8139;
       color: #fff;
     }
 
@@ -475,7 +475,7 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: #aa8038;
+      background: #ab8139;
       display: inline-block;
       margin-bottom: 28px;
     }
@@ -562,7 +562,7 @@
     }
 
     .card-link:hover {
-      color: #aa8038;
+      color: #ab8139;
     }
 
     .card-link svg {
@@ -614,21 +614,21 @@
             <ul class="feature-list">
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Years of experience across IT
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Certify industry leading expert
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Up-to-date knowledge latest tech
@@ -649,21 +649,21 @@
             <ul class="feature-list">
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Skilled in adapting tech
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Successfully delivered solutions
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Experience with cloud, on-premise
@@ -684,21 +684,21 @@
             <ul class="feature-list">
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Recognized by top brands
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Proven results across industries
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Long-term partnerships with Fortune
@@ -719,21 +719,21 @@
             <ul class="feature-list">
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Real-Time Project Updates
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Consistent Feedback Loops
               </li>
               <li>
                 <span class="check-icon"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3 8L6.5 11.5L13 5" stroke="#aa8038" stroke-width="1.6" stroke-linecap="round"
+                    <path d="M3 8L6.5 11.5L13 5" stroke="#ab8139" stroke-width="1.6" stroke-linecap="round"
                       stroke-linejoin="round" />
                   </svg></span>
                 Dedicated Project Accounts Managers
@@ -897,7 +897,7 @@
       left: 0;
       top: 0;
       height: 100%;
-      background: #aa8038;
+      background: #ab8139;
       border-radius: 999px;
       transition: width 0.35s ease;
     }
@@ -1175,7 +1175,7 @@
     }
 
     .our-service-card-title:hover{
-      color: #aa8038;
+      color: #ab8139;
     }
 
     .our-service-card-desc {
@@ -1201,7 +1201,7 @@
       transition: color .2s;
     }
 
-    .card-footer-link:hover { color: #aa8038; }
+    .card-footer-link:hover { color: #ab8139; }
     .card-footer-link .arrow {
       width: 32px;
       height: 32px;
@@ -1214,8 +1214,8 @@
     }
 
     .card-footer-link:hover .arrow {
-      background: #aa8038;
-      border-color: #aa8038;
+      background: #ab8139;
+      border-color: #ab8139;
     }
 
     .card-footer-link .arrow svg {
@@ -1251,7 +1251,7 @@
     }
 
     .btn-view-all:hover {
-      background: #aa8038;
+      background: #ab8139;
       color: #fff;
     }
 
@@ -1259,7 +1259,7 @@
       width: 34px;
       height: 34px;
       border-radius: 50%;
-      background: #aa8038;
+      background: #ab8139;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1279,7 +1279,7 @@
     }
 
     .btn-view-all:hover .btn-circle svg { 
-      stroke: #aa8038; 
+      stroke: #ab8139; 
     }
 
     /* ── Responsive ── */
@@ -1452,7 +1452,7 @@
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         font-size: 14px;
         font-weight: 600;
@@ -1511,7 +1511,7 @@
       .card-number-prob {
         font-size: 48px;
         font-weight: 800;
-        color: #aa8038;
+        color: #ab8139;
         line-height: 1;
         margin-bottom: 36px;
         letter-spacing: -.03em;
@@ -1534,7 +1534,7 @@
 
       /* Highlighted word in description */
       .card-desc-prob .highlight {
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 500;
       }
 
@@ -1698,7 +1698,7 @@
     }
 
     .step-card:hover {
-      border-color: #aa8038;
+      border-color: #ab8139;
     }
 
     /* Watermark icon top-right */
@@ -1755,7 +1755,7 @@
     }
 
     .card-link-how:hover {
-      color: #aa8038;
+      color: #ab8139;
     }
 
     .card-link-how svg {
@@ -1798,7 +1798,7 @@
     }
 
     .free-tag {
-      background: #aa8038;
+      background: #ab8139;
       color: #fff;
       font-size: 0.8rem;
       font-weight: 700;
@@ -1814,7 +1814,7 @@
     }
 
     .free-bar-text a:hover {
-      color: #aa8038;
+      color: #ab8139;
     }
 
     @media(max-width:991px) {
@@ -2018,14 +2018,14 @@
       left: 0;
       width: 100%;
       height: 2.5px;
-      background: #aa8038;
+      background: #ab8139;
       border-radius: 2px 2px 0 0;
       transform: scaleX(0);
       transition: transform .25s ease;
     }
 
     .tech-tab.active {
-      color: #aa8038; 
+      color: #ab8139; 
     }
     .tech-tab.active::after {
       transform: scaleX(1);
@@ -2060,7 +2060,7 @@
     .tech-card:hover {
       transform: translateY(-4px);
       box-shadow: 0 10px 36px rgba(0,0,0,0.09);
-      border-color: #aa8038;
+      border-color: #ab8139;
       background-color: rgb(251, 242, 222);
     }
 
@@ -2297,7 +2297,7 @@
     .heading-underline {
       width: 52px;
       height: 3px;
-      background: #aa8038;
+      background: #ab8139;
       border-radius: 2px;
       margin-bottom: 24px;
     }
@@ -2319,7 +2319,7 @@
     .contact-label-build {
       font-size: 1rem;
       font-weight: 600;
-      color: #aa8038;
+      color: #ab8139;
       letter-spacing: .08em;
       text-transform: uppercase;
       margin-bottom: 10px;
@@ -2341,7 +2341,7 @@
     }
 
     .contact-desc span {
-      color: #aa8038;
+      color: #ab8139;
       font-weight: 500;
     }
 
@@ -2368,7 +2368,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: #aa8038;
+      background: #ab8139;
       border-radius: 50px;
       transform: scaleX(0);
       transform-origin: left center;
@@ -2378,7 +2378,7 @@
     .btn-query:hover::before { transform: scaleX(1); }
     .btn-query:hover {
       color: #fff;
-      border-color: #aa8038;
+      border-color: #ab8139;
     }
 
     /* Arrow icon wrapper — slides right on hover */
@@ -2458,7 +2458,7 @@
     .biz-num {
       font-size: 22px;
       font-weight: 800;
-      color: #aa8038;
+      color: #ab8139;
       line-height: 1;
       flex-shrink: 0;
       min-width: 32px;

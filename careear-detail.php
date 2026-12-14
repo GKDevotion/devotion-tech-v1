@@ -24,7 +24,7 @@
     }
 
     .cta-btn {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         padding: 11px 22px;
         border-radius: 6px;
@@ -72,7 +72,7 @@
 
     .hero h1 {
         font-size: 38px;
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
         margin-bottom: 16px;
         letter-spacing: -0.5px;
@@ -120,7 +120,7 @@
     }
 
     .apply-btn {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         padding: 13px 28px;
         border-radius: 8px;
@@ -148,7 +148,7 @@
     }
 
     main.content h2 {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 22px;
         font-weight: 800;
         margin-bottom: 16px;
@@ -224,7 +224,7 @@
     }
 
     .overview-row .k {
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 500;
     }
 
@@ -257,11 +257,11 @@
         justify-content: center;
         font-size: 13px;
         font-weight: 700;
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .referral-card {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         border-radius: 12px;
         padding: 22px 20px;
@@ -305,7 +305,7 @@
 
     .section-head h2 {
         font-size: 28px;
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
         margin-bottom: 10px;
     }
@@ -334,7 +334,7 @@
     }
 
     .job-info h4 {
-        color: #aa8038;
+        color: #ab8139;
         font-size: 16.5px;
         font-weight: 700;
         margin-bottom: 8px;
@@ -347,7 +347,7 @@
     }
 
     .job-apply {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         padding: 10px 20px;
         border-radius: 6px;
@@ -363,7 +363,7 @@
     }
 
     .contact-cta {
-        background: #aa8038;
+        background: #ab8139;
         border-radius: 14px;
         padding: 44px 40px;
         color: #fff;
@@ -388,7 +388,7 @@
 
     .contact-cta a.btn {
         background: #fff;
-        color: #aa8038;
+        color: #ab8139;
         padding: 12px 26px;
         border-radius: 6px;
         font-weight: 700;

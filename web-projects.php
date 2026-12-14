@@ -67,7 +67,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -162,7 +162,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
         align-items: center;
         gap: 10px;
         margin-bottom: 25px;
-        color: #B38F51;
+        color: #ab8139;
         font-size: 1.2rem;
         font-weight: 600;
         letter-spacing: 2px;
@@ -172,7 +172,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
     .eyebrow-dot {
         width: 7px;
         height: 7px;
-        background: #B38F51;
+        background: #ab8139;
         border-radius: 50%;
         box-shadow: 0 0 0 5px rgba(179, 143, 81, .10);
     }
@@ -190,7 +190,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
     }
 
     .web-hero h1 span {
-        color: #B38F51;
+        color: #ab8139;
     }
 
 
@@ -246,8 +246,8 @@ $projects = array_values(array_filter($portfolio, function ($p) {
     /* GOLD BUTTON */
 
     .web-hero .btn-gold {
-        background: #B38F51;
-        border: 1px solid #B38F51;
+        background: #ab8139;
+        border: 1px solid #ab8139;
         color: #FFFFFF;
     }
 
@@ -268,7 +268,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
 
     .web-hero .btn-outline-light:hover {
         color: #FFFFFF;
-        border-color: #B38F51;
+        border-color: #ab8139;
     }
 
 
@@ -296,7 +296,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
     .meta-dot {
         width: 5px;
         height: 5px;
-        background: #B38F51;
+        background: #ab8139;
         border-radius: 50%;
     }
 
@@ -399,7 +399,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
         gap: 10px;
         font-size: 1.2rem;
         font-weight: 700;
-        color: #b38f51;
+        color: #ab8139;
         letter-spacing: .04em;
         text-transform: uppercase;
         margin-bottom: 12px;
@@ -431,7 +431,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
         display: block;
         font-size: 1.3rem;
         font-weight: 800;
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .cf-stats .item span {
@@ -457,7 +457,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, #070d24, #152a58);
+        background: linear-gradient(135deg, var(--light-blue), #152a58);
         border-radius: 26px;
         padding: 52px 48px;
         display: flex;
@@ -470,14 +470,14 @@ $projects = array_values(array_filter($portfolio, function ($p) {
     }
 
     .careers::after {
-        content: "";
-        position: absolute;
-        right: -60px;
-        top: -60px;
-        width: 260px;
-        height: 260px;
-        border-radius: 50%;
-        background: #000;
+            content: "";
+            position: absolute;
+            right: -125px;
+            top: -158px;
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            background: #000;
     }
 
     .careers-copy {
@@ -631,7 +631,7 @@ $projects = array_values(array_filter($portfolio, function ($p) {
 <section class="container" style="padding-top:0;">
     <div class="careers">
         <div class="careers-copy">
-            <span class="eyebrow" style="color:#b38f51;">Have A Website Problem?</span>
+            <span class="eyebrow" style="color:#ab8139;">Have A Website Problem?</span>
             <h2>Tell us what's not working — we'll tell you what to build instead</h2>
             <p>Book a discovery call and we'll give you an honest read on whether a rebuild, or something smaller, actually solves it.</p>
         </div>

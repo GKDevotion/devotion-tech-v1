@@ -109,7 +109,7 @@
         color: var(--gold); opacity: .65;
     }
     .fc-pullquote p { font-size: 1.02rem; font-weight: 500; color: var(--navy-deep); font-style: italic; line-height: 1.6; margin-bottom: 10px !important; }
-    .fc-pullquote span { font-size: .82rem; color: var(--muted); }
+    .fc-pullquote span { font-size: 1rem; color: var(--muted); }
     .fc-pullquote span strong { color: var(--navy-deep); }
 
     .fc-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
@@ -117,7 +117,7 @@
 
     /* CTA */
     .careers {
-        background: linear-gradient(135deg, var(--navy-deep), var(--navy-mid));
+        background: linear-gradient(135deg, var(--light-blue), var(--navy-mid));
         border-radius: 26px;
         padding: 52px 48px;
         display: flex; align-items: center; justify-content: space-between;
@@ -187,7 +187,7 @@
         <!-- CTA -->
         <div class="careers">
             <div class="careers-copy">
-                <span class="eyebrow">Want Results Like These?</span>
+                <span class="eyebrow text-white">Want Results Like These?</span>
                 <h2>Let's talk about what your case study could look like</h2>
                 <p>Book a discovery call and we'll tell you honestly what outcome is realistic for your project and timeline.</p>
             </div>

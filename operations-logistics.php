@@ -77,7 +77,7 @@ function ops_icon($icons, $key)
     }
 
     .btn-gold {
-        background: #b38f51;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -101,7 +101,7 @@ function ops_icon($icons, $key)
     }
 
     .btn-outline-dark:hover {
-        border-color: #b38f51;
+        border-color: #ab8139;
         color: #8f7040;
     }
 
@@ -144,7 +144,7 @@ function ops_icon($icons, $key)
         justify-content: center;
         gap: 9px;
         margin-bottom: 18px;
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.2rem;
         font-weight: 500;
         letter-spacing: 0.2px;
@@ -155,7 +155,7 @@ function ops_icon($icons, $key)
         height: 7px;
         display: inline-block;
         border-radius: 50%;
-        background: #b38f51;
+        background: #ab8139;
         box-shadow:
             0 0 0 4px rgba(179, 143, 81, 0.10),
             0 0 14px rgba(179, 143, 81, 0.40);
@@ -177,7 +177,7 @@ function ops_icon($icons, $key)
 
     .ops-hero h1 strong {
         display: block;
-        color: #b38f51;
+        color: #ab8139;
         font-weight: 700;
     }
 
@@ -208,7 +208,7 @@ function ops_icon($icons, $key)
 
         margin: 28px auto 0;
 
-        background: #b38f51;
+        background: #ab8139;
 
         border-radius: 50px;
 
@@ -367,7 +367,7 @@ function ops_icon($icons, $key)
     }
 
     .pipeline-header h2 span {
-        color: #b38f51;
+        color: #ab8139;
     }
 
     .pipeline-header p {
@@ -426,7 +426,7 @@ function ops_icon($icons, $key)
         width: 100%;
         height: 1px;
 
-        background: #b38f51;
+        background: #ab8139;
 
         opacity: 0.65;
     }
@@ -482,7 +482,7 @@ function ops_icon($icons, $key)
 
         background: #ffffff;
 
-        color: #b38f51;
+        color: #ab8139;
 
         box-shadow:
             0 0 0 7px #ffffff,
@@ -498,9 +498,9 @@ function ops_icon($icons, $key)
     .pipeline-node:hover .pn-circle {
         color: #ffffff;
 
-        background: #b38f51;
+        background: #ab8139;
 
-        border-color: #b38f51;
+        border-color: #ab8139;
 
         box-shadow:
             0 0 0 7px #ffffff,
@@ -623,7 +623,7 @@ function ops_icon($icons, $key)
 ========================================================= */
 
     .system-card-number {
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.5rem;
         font-weight: 700;
         letter-spacing: 1px;
@@ -645,7 +645,7 @@ function ops_icon($icons, $key)
         border: 1px solid #e5ddd1;
         border-radius: 13px;
 
-        color: #b38f51;
+        color: #ab8139;
 
         background: #f8f5ef;
 
@@ -658,9 +658,9 @@ function ops_icon($icons, $key)
     .system-card:hover .sc-icon {
         color: #ffffff;
 
-        background: #b38f51;
+        background: #ab8139;
 
-        border-color: #b38f51;
+        border-color: #ab8139;
     }
 
     .sc-icon svg {
@@ -686,7 +686,7 @@ function ops_icon($icons, $key)
     }
 
     .sc-abbr {
-        color: #b38f51;
+        color: #ab8139;
         font-size: 1.2rem;
         font-weight: 700;
         letter-spacing: 0.8px;
@@ -754,7 +754,7 @@ function ops_icon($icons, $key)
     }
 
     .sc-stat strong {
-        color: #b38f51;
+        color: #ab8139;
 
         font-size: 23px;
         line-height: 1.1;
@@ -796,7 +796,7 @@ function ops_icon($icons, $key)
     }
 
     .sc-details-btn i {
-        color: #b38f51;
+        color: #ab8139;
 
         transition: transform 0.2s ease;
     }
@@ -810,7 +810,7 @@ function ops_icon($icons, $key)
     }
 
     .sc-details-btn:hover i {
-        color: #b38f51;
+        color: #ab8139;
 
         transform: translate(2px, -2px);
     }
@@ -1062,14 +1062,7 @@ function ops_icon($icons, $key)
 
         border-radius: 25px;
 
-        background:
-            radial-gradient(circle at 92% 20%,
-                rgba(179, 143, 81, 0.16),
-                transparent 25%),
-            linear-gradient(135deg,
-                #030711 0%,
-                #081128 52%,
-                #172b59 100%);
+        background: var(--light-blue);
 
         border: 1px solid rgba(255, 255, 255, 0.07);
 
@@ -1119,7 +1112,7 @@ function ops_icon($icons, $key)
 
         margin-bottom: 13px;
 
-        color: #b38f51;
+        color: #fff;
 
         font-size: 13px;
         font-weight: 500;
@@ -1135,7 +1128,7 @@ function ops_icon($icons, $key)
 
         border-radius: 50%;
 
-        background: #b38f51;
+        background: #fff;
 
         box-shadow:
             0 0 0 4px rgba(179, 143, 81, 0.10),
@@ -1163,7 +1156,7 @@ function ops_icon($icons, $key)
     }
 
     .pipeline-cta h2 span {
-        color: #b38f51;
+        color: #ab8139;
     }
 
 
@@ -1178,7 +1171,7 @@ function ops_icon($icons, $key)
 
         color: rgba(255, 255, 255, 0.67);
 
-        font-size: 14px;
+        font-size: 1rem;
         line-height: 1.7;
     }
 
@@ -1252,9 +1245,9 @@ function ops_icon($icons, $key)
     .pipeline-cta-btn.primary {
         color: #ffffff;
 
-        background: #b38f51;
+        background: #ab8139;
 
-        border: 1px solid #b38f51;
+        border: 1px solid #ab8139;
 
         box-shadow:
             0 8px 22px rgba(179, 143, 81, 0.20);

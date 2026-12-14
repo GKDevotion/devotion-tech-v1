@@ -241,7 +241,7 @@
         width: 46px;
         height: 46px;
         border-radius: 50%;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         font-weight: 800;
         font-size: 16px;
@@ -284,9 +284,9 @@
     }
 
     .filter-pill.active {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
-        border-color: #aa8038;
+        border-color: #ab8139;
     }
 
     .job-list {
@@ -343,7 +343,7 @@
     }
 
     .job-apply {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         padding: 11px 22px;
         border-radius: 6px;
@@ -403,7 +403,7 @@
         width: 40px;
         height: 40px;
         border-radius: 50%;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         display: flex;
         align-items: center;
@@ -425,7 +425,7 @@
 
     /* CONTACT CTA */
     .contact-cta {
-        background: #12172e;
+        background: var(--light-blue);
         border-radius: 14px;
         padding: 44px 40px;
         color: #fff;
@@ -448,7 +448,7 @@
     }
 
     .contact-cta a.btn {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         padding: 12px 26px;
         border-radius: 6px;
@@ -560,56 +560,56 @@
         </div>
         <div class="benefit-grid">
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Competitive Salary</h4>
                     <p>Market-benchmarked pay with regular performance reviews and raises.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Health Coverage</h4>
                     <p>Comprehensive medical, dental, and vision coverage for you and your dependents.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Paid Time Off</h4>
                     <p>Generous annual leave, plus public holidays and paid sick leave.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Learning Budget</h4>
                     <p>Annual allowance for courses, certifications, and industry conferences.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139"></i>
                 <div>
                     <h4>Remote &amp; Hybrid Options</h4>
                     <p>Work from home, our office, or a mix — whatever suits your role and life.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Latest Equipment</h4>
                     <p>A laptop and setup of your choice, refreshed on a regular cycle.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Team Retreats</h4>
                     <p>Company-wide offsites and team events to celebrate wins and unwind.</p>
                 </div>
             </div>
             <div class="benefit-item">
-                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #aa8038;"></i>
+                <i class="bi bi-check-circle-fill" style="font-size:20px; color: #ab8139;"></i>
                 <div>
                     <h4>Career Growth Plans</h4>
                     <p>Clear progression frameworks and mentorship at every level.</p>
@@ -853,14 +853,14 @@
   }
   
   .apply-note{ 
-    border:1px solid #aa8038;
+    border:1px solid #ab8139;
     border-radius:10px;
     padding:16px 18px;
     font-size:1rem;
     color:#1b2036;
   }
     .apply-note strong{ 
-        color:#aa8038; 
+        color:#ab8139; 
     }
 
   .apply-form-card{
@@ -889,7 +889,7 @@
     color:#1b2036;
   }
     .form-field label .req{ 
-        color:#aa8038; 
+        color:#ab8139; 
     }
   .form-field input[type="text"],
   .form-field input[type="email"],
@@ -923,8 +923,8 @@
   .upload-box .upload-icon{
     width:42px;height:42px;
     border-radius:50%; 
-    border: 1px solid #aa8038;
-    color:#aa8038;
+    border: 1px solid #ab8139;
+    color:#ab8139;
     display:flex;align-items:center;justify-content:center;
     margin:0 auto 12px;
     font-size:18px;
@@ -957,7 +957,7 @@
   }
 
   .submit-btn{
-    background:#aa8038;
+    background:#ab8139;
     color:#fff;
     border:none;
     padding:14px 0;
@@ -968,7 +968,7 @@
     cursor:pointer;
   }
     .submit-btn:hover{ 
-        background:#aa8038; 
+        background:#ab8139; 
     }
 </style>
 
@@ -1000,7 +1000,7 @@
       </div>
 
       <div class="apply-note">
-        <strong>Accepted formats:</strong> PDF, DOC, or DOCX, up to 5MB. Your information is handled in line with our <a href="privacy-policy.php" style="text-decoration:underline; color:#aa8038;">Privacy Policy</a>.
+        <strong>Accepted formats:</strong> PDF, DOC, or DOCX, up to 5MB. Your information is handled in line with our <a href="privacy-policy.php" style="text-decoration:underline; color:#ab8139;">Privacy Policy</a>.
       </div>
     </div>
 

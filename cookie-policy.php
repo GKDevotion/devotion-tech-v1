@@ -10,7 +10,7 @@
 
 <style>
   :root {
-    --primary: #aa8038;
+    --primary: #ab8139;
     --primary-dark: #8a672c;
     --ink: #1a1d29;
     --gray: #6b7280;

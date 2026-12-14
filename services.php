@@ -49,8 +49,8 @@
 
 <style>
     :root {
-        --gold: #b38f51;
-        --gold-dark: #b38f51;
+        --gold: #ab8139;
+        --gold-dark: #ab8139;
         --navy: #070d24;
         --navy-soft: #152a58;
         --border: #e8e3d6;
@@ -392,7 +392,7 @@
 
     /* ---------- CTA ---------- */
     .careers {
-        background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+        background: linear-gradient(135deg, var(--light-blue), var(--navy-soft));
         border-radius: 26px;
         padding: 56px 48px;
         display: flex;

@@ -1,7 +1,7 @@
 
   <style>
     :root{
-      --accent:#aa8038;
+      --accent:#ab8139;
       --accent-soft:#f2e7d5;
       --ink:#161a20;
       --muted:#5c6470;

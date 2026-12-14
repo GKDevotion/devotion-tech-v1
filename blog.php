@@ -38,7 +38,7 @@
     .section-label span {
         font-size: 1rem;
         font-weight: 800;
-        color: #aa8038;
+        color: #ab8139;
         letter-spacing: 0.5px;
         text-transform: uppercase;
     }
@@ -72,7 +72,7 @@
     .article-cat {
         font-size: 0.9rem;
         font-weight: 600;
-        color: #aa8038;
+        color: #ab8139;
         letter-spacing: 0.4px;
         margin-bottom: 8px;
         text-transform: uppercase;
@@ -86,7 +86,7 @@
     }
 
     .article-row h3:hover {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .article-row p {
@@ -114,7 +114,7 @@
         width: 30px;
         height: 30px;
         border-radius: 50%;
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         display: flex;
         align-items: center;
@@ -128,15 +128,15 @@
         text-align: center;
         margin-top: 20px;
         padding: 14px;
-        border: 1.5px solid #aa8038;
-        color: #aa8038;
+        border: 1.5px solid #ab8139;
+        color: #ab8139;
         border-radius: 8px;
         font-weight: 700;
         font-size: 14px;
     }
 
     .load-more:hover {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
     }
 
@@ -175,7 +175,7 @@
     }
 
     .cat-list li a:hover {
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .cat-list li a span {
@@ -229,13 +229,13 @@
     }
 
     .tag:hover {
-        background: #aa8038;
-        border-color: #aa8038;
+        background: #ab8139;
+        border-color: #ab8139;
         color: #fff;
     }
 
     .cta-block {
-        background: #1a1d29;
+        background: var(--light-blue);
         color: #fff;
         border-radius: 12px;
         padding: 30px 26px;
@@ -255,7 +255,7 @@
     }
 
     .cta-block button {
-        background: #aa8038;
+        background: #ab8139;
         color: #fff;
         border: none;
         padding: 12px 26px;

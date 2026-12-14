@@ -116,11 +116,11 @@
     .toc-list a:hover,
     .toc-list a.active {
         /* background:#fff; */
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .toc-num {
-        color: #aa8038;
+        color: #ab8139;
         font-weight: 800;
         margin-right: 6px;
     }
@@ -228,7 +228,7 @@
         font-size: 1rem;
         font-weight: 800;
         margin-bottom: 6px;
-        color: #aa8038;
+        color: #ab8139;
     }
 
     .right-card p {
@@ -259,7 +259,7 @@
     }
 
     .contact-box a {
-        color: #aa8038;
+        color: #ab8139;
         background: #fff;
         padding: 11px 22px;
         border-radius: 8px;
