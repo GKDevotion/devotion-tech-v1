@@ -47,6 +47,8 @@ if (!isset($siteBase)) {
                 <li><a href="<?php echo $siteBase; ?>/our-team"><i class="bi bi-person-video3"></i> Our Team <i class="bi bi-chevron-right ms-auto"></i></a></li>
                 <li><a href="<?php echo $siteBase; ?>/why-choose-us"><i class="bi bi-star-fill"></i> Why Choose Us <i class="bi bi-chevron-right ms-auto"></i></a></li>
                 <li><a href="<?php echo $siteBase; ?>/testimonial"><i class="bi bi-people"></i> Our Clients <i class="bi bi-chevron-right ms-auto"></i></a></li>
+                <li><a href="<?php echo $siteBase; ?>/contact"><i class="bi bi-people"></i> Contact Us<i class="bi bi-chevron-right ms-auto"></i></a></li>
+
               </ul>
             </div>
           </li>

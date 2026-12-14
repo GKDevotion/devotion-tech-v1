@@ -187,7 +187,7 @@
                                 </div>
                                 <div>
                                     <div class="info-title">Office</div>
-                                    <p class="info-text">Southeast Loop 712<br>H Street NE Spring</p>
+                                    <p class="info-text"> 1012 , Churchill Executive Tower , Al Amal St - Business bay , Dubai, UAE</p>
                                 </div>
                             </div>
                         </div>
@@ -346,12 +346,12 @@
                 
                 <div class="map-wrapper">
                     
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14600.672659104033!2d90.35489815!3d23.812648799999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c11bc6480c45%3A0x1b7e412586a111!2sMirpur%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.6612909885516!2d55.263365799999995!3d25.1809122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69ce658fbc5b%3A0x62ca80127bf7e0f6!2sChurchill%20Executive%20Towers!5e0!3m2!1sen!2sin!4v1797240121000!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-                    <div class="map-info-card">
+                    <div class="map-info-card d-none">
                         
                         <div class="d-flex justify-content-between align-items-start mb-2">
-                            <h2 class="map-title pe-2">Egens Lab Limited</h2>
+                            <h2 class="map-title pe-2">Churchill Executive Tower</h2>
                             <div class="d-flex gap-1">
                                 <a href="#" class="icon-btn" title="Share">
                                     <i class="bi bi-box-arrow-up-right"></i>
@@ -363,9 +363,7 @@
                         </div>
 
                         <p class="map-address">
-                            House#168/170, Road 02<br>
-                            Avenue 1, Dhaka 1216,<br>
-                            Bangladesh
+                             1012 , Churchill Executive Tower , Al Amal St - Business bay , Dubai, UAE
                         </p>
 
                         <div class="d-flex align-items-center" style="font-size: 0.85rem;">

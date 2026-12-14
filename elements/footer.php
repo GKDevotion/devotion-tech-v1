@@ -332,7 +332,8 @@ if (!isset($siteBase)) {
     <div class="container">
       <div class="row align-items-center">
         <div class="col-12 col-md-8">
-          <a href="careear.php" class="footer-nav-link">Carrear</a>
+          <a href="contact.php" class="footer-nav-link">Contact Us</a>
+          <a href="careers.php" class="footer-nav-link">Careers</a>
           <a href="privacy-policy.php" class="footer-nav-link">Privacy Policy</a>
           <a href="cookie-policy.php" class="footer-nav-link">Cookie Policy</a>
           <a href="terms-condition.php" class="footer-nav-link">Terms Of Condition</a> 
