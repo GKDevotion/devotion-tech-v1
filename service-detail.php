@@ -2859,7 +2859,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
 
                                 <li>
 
-                                    <a href="service-detail.php?slug=<?php echo urlencode($s['slug']); ?>" class="<?php echo $s['slug'] === $service['slug'] ? 'active' : ''; ?>">
+                                    <a href="<?php echo $siteBase; ?>/services/<?php echo rawurlencode($s['slug']); ?>" class="<?php echo $s['slug'] === $service['slug'] ? 'active' : ''; ?>">
                                         <span class="service-nav-icon">
                                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                                                 <circle cx="12" cy="12" r="8" />
@@ -3217,7 +3217,7 @@ $otherServices = array_values(array_filter($services, function ($s) use ($servic
                     if ($count >= 4) break;
                     $count++;
                 ?>
-                    <a href="service-detail.php?slug=<?php echo urlencode($rel['slug']); ?>" class="related-card">
+                    <a href="<?php echo $siteBase; ?>/services/<?php echo rawurlencode($rel['slug']); ?>" class="related-card">
                         <div class="r-icon"><?php echo svc_icon($icons, $rel['icon']); ?></div>
                         <h4><?php echo htmlspecialchars($rel['title']); ?></h4>
                         <span><?php echo htmlspecialchars($rel['category_label']); ?></span>

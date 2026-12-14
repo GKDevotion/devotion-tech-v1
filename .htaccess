@@ -6,6 +6,7 @@
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+Options -MultiViews
 
 # If your site lives in a subfolder, this MUST match it exactly.
 # Example shown for your local XAMPP path: 127.0.0.1/core/d-tech/
@@ -17,23 +18,23 @@ RewriteBase /core/d-tech/
 #          what actually changes what the visitor sees in the
 #          address bar.
 # ---------------------------------------------------------------
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /service-detail\.php\?slug=([^\s&]+) [NC]
-RewriteRule ^ services/%1? [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?service-detail\.php\?slug=([^\s&]+) [NC]
+RewriteRule ^ services/%2? [R=301,L]
 
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /operations-logistics-detail\.php\?slug=([^\s&]+) [NC]
-RewriteRule ^ operations-logistics/%1? [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?operations-logistics-detail\.php\?slug=([^\s&]+) [NC]
+RewriteRule ^ operations-logistics/%2? [R=301,L]
 
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /sales-marketing-detail\.php\?slug=([^\s&]+) [NC]
-RewriteRule ^ sales-marketing/%1? [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?sales-marketing-detail\.php\?slug=([^\s&]+) [NC]
+RewriteRule ^ sales-marketing/%2? [R=301,L]
 
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /finance-analytics-detail\.php\?slug=([^\s&]+) [NC]
-RewriteRule ^ finance-analytics/%1? [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?finance-analytics-detail\.php\?slug=([^\s&]+) [NC]
+RewriteRule ^ finance-analytics/%2? [R=301,L]
 
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /customer-support-detail\.php\?slug=([^\s&]+) [NC]
-RewriteRule ^ customer-support/%1? [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?customer-support-detail\.php\?slug=([^\s&]+) [NC]
+RewriteRule ^ customer-support/%2? [R=301,L]
 
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /technology-detail\.php\?slug=([^\s&]+) [NC]
-RewriteRule ^ technology/%1? [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?technology-detail\.php\?slug=([^\s&]+) [NC]
+RewriteRule ^ technology/%2? [R=301,L]
 
 # ---------------------------------------------------------------
 # STEP 2 — Also strip a bare ".php" from any request that still

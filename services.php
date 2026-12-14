@@ -520,7 +520,7 @@
                     $extraClass = 'tall';
                 }
                 ?>
-                <a href="service-detail.php?slug=<?php echo urlencode($service['slug']); ?>"
+                <a href="<?php echo $siteBase; ?>/services/<?php echo rawurlencode($service['slug']); ?>"
                     class="bento-card <?php echo $extraClass; ?>"
                     data-cat="<?php echo htmlspecialchars($service['category']); ?>">
                     <div>
