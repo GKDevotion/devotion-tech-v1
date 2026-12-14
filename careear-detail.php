@@ -535,7 +535,7 @@
 
         <section id="apply">
             <h2>Ready to Apply?</h2>
-            <p>Send your resume and a short note about your experience to <strong>careers@devotiontech.com</strong>, or use the button below to apply directly. Our talent team typically responds within 3–5 business days.</p>
+            <p>Send your resume and a short note about your experience to <strong>hello@devotiontech.io</strong>, or use the button below to apply directly. Our talent team typically responds within 3–5 business days.</p>
             <a href="#" class="apply-btn" style="display:inline-block;">Apply For This Role →</a>
         </section>
 
