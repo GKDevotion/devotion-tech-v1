@@ -267,10 +267,11 @@ if (!isset($siteBase)) {
         <div class="col-12 col-sm-6 col-lg-3">
           <h6 class="footer-heading">Our Services</h6>
           <ul class="footer-services">
-            <li>Cloud Solutions</li>
-            <li>IT Consulting &amp; Strategy</li>
-            <li>Data Backup &amp; Recovery</li>
-            <li>Network &amp; Infrastructure</li>
+            <li><a href="<?php echo $siteBase; ?>/service-detail.php?slug=web-development" class="text-decoration-none text-dark">Frontend Development</a></li>
+            <li><a href="<?php echo $siteBase; ?>/service-detail.php?slug=custom-software-development" class="text-decoration-none text-dark">Backend Development</a></li>
+            <li><a href="<?php echo $siteBase; ?>/service-detail.php?slug=app-development" class="text-decoration-none text-dark">Mobile App Development</a></li>
+            <li><a href="<?php echo $siteBase; ?>/service-detail.php?slug=custom-software-development" class="text-decoration-none text-dark">API Development</a></li>
+            <li><a href="<?php echo $siteBase; ?>/infrastructure.php" class="text-decoration-none text-dark">Cloud Solutions</a></li>
           </ul>
         </div>
 
@@ -295,6 +296,17 @@ if (!isset($siteBase)) {
             <div>
               <div class="contact-label">Email Address</div>
               <div class="contact-value"><a href="mailto:hello@devotiontech.io" class="text-dark text-decoration-none">hello@devotiontech.io</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div>
+              <div class="contact-label">Office Address</div>
+              <div class="contact-value">
+                <a href="https://maps.app.goo.gl/ubpu3gfMZTyPBwWZ7" class="text-dark text-decoration-none"> 1012 , Churchill Executive Tower , Al Amal St - Business bay , Dubai, UAE</a></div>
             </div>
           </div>
         </div>
