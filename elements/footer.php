@@ -179,7 +179,7 @@ if (!isset($siteBase)) {
     }
     .newsletter-input:focus {
       border-color: #000;
-      background: rgba(255,255,255,0.1);
+      /* background: rgba(255,255,255,0.1); */
     }
     .newsletter-btn {
       background: #fff;
